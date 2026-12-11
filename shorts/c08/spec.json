@@ -1,0 +1,65 @@
+{
+ "title": "EF5 TORNADO|HIT THEIR BASE?!",
+ "source": "src/full.mp4",
+ "segments": [
+  {
+   "kind": "vo",
+   "vo": "hook",
+   "src": 67.1,
+   "norm": false,
+   "gain_db": 6
+  },
+  {
+   "kind": "az",
+   "in": 3.6,
+   "out": 8.2
+  },
+  {
+   "kind": "az",
+   "in": 9.5,
+   "out": 13.5
+  },
+  {
+   "kind": "az",
+   "in": 15.5,
+   "out": 22.0
+  },
+  {
+   "kind": "az",
+   "in": 60.9,
+   "out": 67.1
+  },
+  {
+   "kind": "az",
+   "in": 67.1,
+   "out": 74.4,
+   "zoom": 1.18
+  },
+  {
+   "kind": "az",
+   "in": 74.4,
+   "out": 82.2
+  },
+  {
+   "kind": "outro",
+   "vo": "vo_outro",
+   "dur": 4.0,
+   "src": 67.1,
+   "lines": [
+    "FULL VIDEO ON",
+    "@Luka_Andrews",
+    "2 Idiots Try to",
+    "Survive an EF5 Tornad…",
+    "CC BY, link in description"
+   ]
+  }
+ ],
+ "music": {
+  "file": "music.mp3",
+  "vol": 0.1
+ },
+ "whoosh": {
+  "file": "whoosh.mp3",
+  "vol": 0.35
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "title": "HEROBRINE SHRINE|GONE WRONG!",
+ "source": "src/full.mp4",
+ "segments": [
+  {
+   "kind": "vo",
+   "vo": "hook",
+   "src": 35.0,
+   "norm": false,
+   "gain_db": 6
+  },
+  {
+   "kind": "az",
+   "in": 3.3,
+   "out": 11.7
+  },
+  {
+   "kind": "az",
+   "in": 23.4,
+   "out": 31.3
+  },
+  {
+   "kind": "az",
+   "in": 35.0,
+   "out": 39.0,
+   "zoom": 1.18
+  },
+  {
+   "kind": "az",
+   "in": 40.7,
+   "out": 47.8
+  },
+  {
+   "kind": "az",
+   "in": 56.9,
+   "out": 61.0
+  },
+  {
+   "kind": "az",
+   "in": 61.0,
+   "out": 64.2
+  },
+  {
+   "kind": "outro",
+   "vo": "vo_outro",
+   "dur": 4.0,
+   "src": 35.0,
+   "lines": [
+    "FULL VIDEO ON",
+    "@RileyTastic",
+    "We Tried To Beat",
+    "Minecraft’s SCARIEST …",
+    "CC BY, link in description"
+   ]
+  }
+ ],
+ "music": {
+  "file": "music.mp3",
+  "vol": 0.1
+ },
+ "whoosh": {
+  "file": "whoosh.mp3",
+  "vol": 0.35
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "title": "GIANT ALLIGATOR|ATTACK?!",
+ "source": "src/full.mp4",
+ "segments": [
+  {
+   "kind": "vo",
+   "vo": "hook",
+   "src": 10.7,
+   "norm": false,
+   "gain_db": 6
+  },
+  {
+   "kind": "az",
+   "in": 3.8,
+   "out": 10.5
+  },
+  {
+   "kind": "az",
+   "in": 10.7,
+   "out": 14.9
+  },
+  {
+   "kind": "az",
+   "in": 15.1,
+   "out": 19.6
+  },
+  {
+   "kind": "az",
+   "in": 19.9,
+   "out": 25.4
+  },
+  {
+   "kind": "az",
+   "in": 25.5,
+   "out": 28.4
+  },
+  {
+   "kind": "az",
+   "in": 28.7,
+   "out": 34.9,
+   "zoom": 1.18
+  },
+  {
+   "kind": "outro",
+   "vo": "vo_outro",
+   "dur": 4.0,
+   "src": 10.7,
+   "lines": [
+    "FULL VIDEO ON",
+    "@Painful",
+    "I Survived 100 Days in",
+    "the Atlantic Ocean on…",
+    "CC BY, link in description"
+   ]
+  }
+ ],
+ "music": {
+  "file": "music.mp3",
+  "vol": 0.1
+ },
+ "whoosh": {
+  "file": "whoosh.mp3",
+  "vol": 0.35
+ }
+}

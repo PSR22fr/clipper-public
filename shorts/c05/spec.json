@@ -1,0 +1,70 @@
+{
+ "title": "LLAMA VS SHEEP|WHO WINS?",
+ "source": "src/full.mp4",
+ "segments": [
+  {
+   "kind": "vo",
+   "vo": "hook",
+   "src": 25.4,
+   "norm": false,
+   "gain_db": 6
+  },
+  {
+   "kind": "az",
+   "in": 3.6,
+   "out": 6.4
+  },
+  {
+   "kind": "az",
+   "in": 6.4,
+   "out": 11.6
+  },
+  {
+   "kind": "az",
+   "in": 11.6,
+   "out": 14.8
+  },
+  {
+   "kind": "az",
+   "in": 14.8,
+   "out": 22.0
+  },
+  {
+   "kind": "az",
+   "in": 25.4,
+   "out": 29.2,
+   "zoom": 1.18
+  },
+  {
+   "kind": "az",
+   "in": 29.2,
+   "out": 33.7
+  },
+  {
+   "kind": "az",
+   "in": 35.9,
+   "out": 38.7
+  },
+  {
+   "kind": "outro",
+   "vo": "vo_outro",
+   "dur": 4.0,
+   "src": 25.4,
+   "lines": [
+    "FULL VIDEO ON",
+    "@CallMeKevin",
+    "Minecraft but it gets",
+    "more chaotic every mi…",
+    "CC BY, link in description"
+   ]
+  }
+ ],
+ "music": {
+  "file": "music.mp3",
+  "vol": 0.1
+ },
+ "whoosh": {
+  "file": "whoosh.mp3",
+  "vol": 0.35
+ }
+}

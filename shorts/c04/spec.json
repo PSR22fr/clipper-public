@@ -1,0 +1,70 @@
+{
+ "title": "UNSTOPPABLE|SPAWN GLITCH",
+ "source": "src/full.mp4",
+ "segments": [
+  {
+   "kind": "vo",
+   "vo": "hook",
+   "src": 68.2,
+   "norm": false,
+   "gain_db": 6
+  },
+  {
+   "kind": "az",
+   "in": 3.6,
+   "out": 10.8
+  },
+  {
+   "kind": "az",
+   "in": 10.8,
+   "out": 19.6
+  },
+  {
+   "kind": "az",
+   "in": 19.6,
+   "out": 21.9
+  },
+  {
+   "kind": "az",
+   "in": 61.1,
+   "out": 64.5
+  },
+  {
+   "kind": "az",
+   "in": 68.2,
+   "out": 74.8,
+   "zoom": 1.18
+  },
+  {
+   "kind": "az",
+   "in": 75.8,
+   "out": 78.0
+  },
+  {
+   "kind": "az",
+   "in": 78.2,
+   "out": 85.1
+  },
+  {
+   "kind": "outro",
+   "vo": "vo_outro",
+   "dur": 4.0,
+   "src": 68.2,
+   "lines": [
+    "FULL VIDEO ON",
+    "@eTurboMC",
+    "Destroying a RACIST",
+    "Pay-To-Win Minecraft …",
+    "CC BY, link in description"
+   ]
+  }
+ ],
+ "music": {
+  "file": "music.mp3",
+  "vol": 0.1
+ },
+ "whoosh": {
+  "file": "whoosh.mp3",
+  "vol": 0.35
+ }
+}

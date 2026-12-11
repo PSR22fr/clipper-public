@@ -1,0 +1,60 @@
+{
+ "title": "SERVER MOD|BETRAYS OWNER?!",
+ "source": "src/full.mp4",
+ "segments": [
+  {
+   "kind": "vo",
+   "vo": "hook",
+   "src": 52.0,
+   "norm": false,
+   "gain_db": 6
+  },
+  {
+   "kind": "az",
+   "in": 3.1,
+   "out": 7.6
+  },
+  {
+   "kind": "az",
+   "in": 14.4,
+   "out": 21.6
+  },
+  {
+   "kind": "az",
+   "in": 22.0,
+   "out": 28.5
+  },
+  {
+   "kind": "az",
+   "in": 31.4,
+   "out": 42.5,
+   "zoom": 1.18
+  },
+  {
+   "kind": "az",
+   "in": 51.9,
+   "out": 59.1
+  },
+  {
+   "kind": "outro",
+   "vo": "vo_outro",
+   "dur": 4.0,
+   "src": 52.0,
+   "lines": [
+    "FULL VIDEO ON",
+    "@eTurboMC",
+    "Duping on a Pay-To-Win",
+    "Minecraft Server! ($1…",
+    "CC BY, link in description"
+   ]
+  }
+ ],
+ "music": {
+  "file": "music.mp3",
+  "vol": 0.1
+ },
+ "whoosh": {
+  "file": "whoosh.mp3",
+  "vol": 0.35
+ }
+}

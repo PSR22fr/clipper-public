@@ -1,0 +1,10 @@
+{
+ "voice": "am_puck",
+ "hook": {
+  "q": "Did a Minecraft staff member just help players destroy his server...?",
+  "shout": "THE MOD BETRAYED?!"
+ },
+ "lines": {
+  "vo_outro": "Watch the full video on eTurbo's channel."
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "voice": "am_puck",
+ "hook": {
+  "q": "Did this Minecraft player instantly regret summoning Herobrine...?",
+  "shout": "HE JUST DIED?!"
+ },
+ "lines": {
+  "vo_outro": "Watch the full video on RileyTastic's channel."
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "voice": "am_puck",
+ "hook": {
+  "q": "Can this Minecraft player survive being eaten alive by a giant alligator...?",
+  "shout": "IN ITS JAWS?!"
+ },
+ "lines": {
+  "vo_outro": "Watch the full video on Painful's channel."
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "title": "HIS BOAT IS A|TICKING BOMB?!",
+ "source": "src/full.mp4",
+ "segments": [
+  {
+   "kind": "vo",
+   "vo": "hook",
+   "src": 26.8,
+   "norm": false,
+   "gain_db": 6
+  },
+  {
+   "kind": "az",
+   "in": 3.4,
+   "out": 10.2
+  },
+  {
+   "kind": "az",
+   "in": 10.2,
+   "out": 16.0
+  },
+  {
+   "kind": "az",
+   "in": 16.0,
+   "out": 22.1
+  },
+  {
+   "kind": "az",
+   "in": 22.1,
+   "out": 26.8
+  },
+  {
+   "kind": "az",
+   "in": 26.8,
+   "out": 34.8,
+   "zoom": 1.18
+  },
+  {
+   "kind": "outro",
+   "vo": "vo_outro",
+   "dur": 4.0,
+   "src": 26.8,
+   "lines": [
+    "FULL VIDEO ON",
+    "@CallMeKevin",
+    "Minecraft but",
+    "everything is a time …",
+    "CC BY, link in description"
+   ]
+  }
+ ],
+ "music": {
+  "file": "music.mp3",
+  "vol": 0.1
+ },
+ "whoosh": {
+  "file": "whoosh.mp3",
+  "vol": 0.35
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "voice": "am_puck",
+ "hook": {
+  "q": "Can an EF5 tornado actually destroy your Minecraft base...?",
+  "shout": "THE ROOF SURVIVED?!"
+ },
+ "lines": {
+  "vo_outro": "Watch the full video on Luka Andrews's channel."
+ }
+}
