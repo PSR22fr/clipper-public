@@ -102,16 +102,31 @@ def gh(*a): return subprocess.run(["gh", *a], capture_output=True, text=True).st
 def git(*a): return subprocess.run(["git", "-C", ROOT, *a], capture_output=True, text=True)
 pairs = list(zip(sys.argv[1::2], sys.argv[2::2])); ready = {}
 for sid, yt in pairs:
-    try: ready[sid] = (yt, prep(sid, yt)); print("prepped", sid, yt, ready[sid][1])
+    try:
+        u = ROOT / "shorts" / sid / "upload.json"
+        sec = json.loads(u.read_text(encoding="utf-8"))["section"] if u.exists() else prep(sid, yt)
+        ready[sid] = (yt, sec); print("prepped", sid, yt, sec)
     except Exception as e: print("SKIP", sid, yt, e); job(f"Short {sid}", 100, f"skipped: {e}"[:80], "failed")
 git("add", "-A", "shorts", "tools", ".github"); git("commit", "-qm", f"Auto Shorts {' '.join(ready)}\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>")
 for _ in range(3):
     if git("push", "-q").returncode == 0: break
     git("pull", "--rebase", "-q")
+def source(sid, yt):  # YouTube blocks GitHub's runners: download here (network only) and hand it over as a release
+    tag = f"src-{yt}"
+    if gh("release", "view", tag, "-R", REPO, "--json", "assets", "--jq", ".assets[].name") == "full.mp4": return tag
+    job(f"Short {sid}", 25, "downloading source (network only)")
+    d = ROOT / "out" / "_src" / yt; d.mkdir(parents=True, exist_ok=True)
+    subprocess.run(["yt-dlp", "-q", "--no-warnings", "-f", "bv*[height<=720][ext=mp4]+ba[ext=m4a]/b[height<=720]", "--merge-output-format", "mp4",
+                    "-o", str(d / "full.mp4"), f"https://www.youtube.com/watch?v={yt}"], check=True)
+    job(f"Short {sid}", 32, "uploading source to GitHub")
+    subprocess.run(["gh", "release", "create", tag, str(d / "full.mp4"), "-R", REPO, "-t", f"Source: {yt} (CC BY)", "-n", f"https://www.youtube.com/watch?v={yt}"], check=True)
+    shutil.rmtree(d, ignore_errors=True); return tag
 runs = {}
 for sid, (yt, sec) in ready.items():
+    try: tag = source(sid, yt)
+    except Exception as e: print("SKIP source", sid, e); job(f"Short {sid}", 30, "source download failed", "failed"); continue
     before = gh("run", "list", "-R", REPO, "-w", "short.yml", "-L", "1", "--json", "databaseId", "--jq", ".[0].databaseId")
-    subprocess.run(["gh", "workflow", "run", "short.yml", "-R", REPO, "-f", f"spec=shorts/{sid}/spec.json", "-f", f"yt={yt}", "-f", f"section={sec}"], check=True)
+    subprocess.run(["gh", "workflow", "run", "short.yml", "-R", REPO, "-f", f"spec=shorts/{sid}/spec.json", "-f", f"source_release={tag}", "-f", f"section={sec}"], check=True)
     rid = before
     while rid == before:
         time.sleep(4); rid = gh("run", "list", "-R", REPO, "-w", "short.yml", "-L", "1", "--json", "databaseId", "--jq", ".[0].databaseId")
