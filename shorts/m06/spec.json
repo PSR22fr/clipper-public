@@ -1,0 +1,90 @@
+{
+ "title": "LEATHER BEATS|NETHERITE?",
+ "source": "src/full.mp4",
+ "segments": [
+  {
+   "kind": "vo",
+   "vo": "hook",
+   "src": 12.0,
+   "norm": false,
+   "gain_db": 6
+  },
+  {
+   "kind": "az",
+   "in": 0.0,
+   "out": 3.95
+  },
+  {
+   "kind": "az",
+   "in": 408.5,
+   "out": 413.8
+  },
+  {
+   "kind": "az",
+   "in": 418.2,
+   "out": 420.9
+  },
+  {
+   "kind": "az",
+   "in": 1762.0,
+   "out": 1766.65
+  },
+  {
+   "kind": "az",
+   "in": 1775.1,
+   "out": 1779.1
+  },
+  {
+   "kind": "az",
+   "in": 1787.6,
+   "out": 1792.4
+  },
+  {
+   "kind": "az",
+   "in": 1815.9,
+   "out": 1818.0
+  },
+  {
+   "kind": "az",
+   "in": 1825.3,
+   "out": 1830.3
+  },
+  {
+   "kind": "az",
+   "in": 2139.0,
+   "out": 2142.1
+  },
+  {
+   "kind": "az",
+   "in": 2145.2,
+   "out": 2149.2,
+   "pic": 2153.0
+  },
+  {
+   "kind": "vo",
+   "vo": "vo_end",
+   "src": 2156.6
+  },
+  {
+   "kind": "outro",
+   "vo": "vo_outro",
+   "dur": 4.0,
+   "src": 13.0,
+   "lines": [
+    "FULL VIDEO ON",
+    "@MakshaMC",
+    "Proving That Leather Armor",
+    "Can Beat Netherite",
+    "CC BY, link in description"
+   ]
+  }
+ ],
+ "music": {
+  "file": "music.mp3",
+  "vol": 0.1
+ },
+ "whoosh": {
+  "file": "whoosh.mp3",
+  "vol": 0.35
+ }
+}

@@ -1,0 +1,420 @@
+{
+ "m02": {
+  "title": "HE SENT IN|A SPY?",
+  "preview": "out/prev/mace.mkv",
+  "avatar_from": "m01",
+  "outro": [
+   "FULL VIDEO ON",
+   "@MakshaMC",
+   "This God Mace",
+   "Shouldn’t Exist",
+   "CC BY, link in description"
+  ],
+  "outro_src": 9.0,
+  "hook": {
+   "q": "Did this Minecraft player really send his teammate to the enemy...?",
+   "shout": "AS A SPY?!",
+   "src": 1167.6
+  },
+  "lines": {
+   "vo_mid": "[low, sneaky] But he was following them... the whole time.",
+   "vo_end": "[tense] And to keep the secret... he had to smash his own teammate."
+  },
+  "parts": [
+   [
+    1031.75,
+    1037.75,
+    "If Finbex could infiltrate their team, perhaps we could find their base and destroy it right before the End fight.",
+    {
+     "pic": 1056.0
+    }
+   ],
+   [
+    1091.15,
+    1093.5,
+    "I wanna join you guys. I wanna join you guys.",
+    {
+     "crop": [
+      0.3,
+      0.0,
+      0.4,
+      0.4
+     ]
+    }
+   ],
+   [
+    1100.15,
+    1101.95,
+    "I'm just kinda fed up with Maksha.",
+    {
+     "crop": [
+      0.3,
+      0.0,
+      0.4,
+      0.4
+     ]
+    }
+   ],
+   [
+    1102.65,
+    1107.2,
+    "That mace, bro, you know when he does that freeze and you're like, AHH, I can't move!",
+    {
+     "crop": [
+      0.3,
+      0.0,
+      0.4,
+      0.4
+     ]
+    }
+   ],
+   [
+    1124.45,
+    1128.3,
+    "We're willing to take you in. We do have a base that we can lead you to.",
+    {
+     "crop": [
+      0.3,
+      0.0,
+      0.4,
+      0.4
+     ]
+    }
+   ],
+   {
+    "vo": "vo_mid",
+    "src": 1135.0
+   },
+   [
+    1168.0,
+    1173.2,
+    "AHH! Oh my god! Hi guys!"
+   ],
+   [
+    1181.0,
+    1183.4,
+    "Guys, I got caught! Get him!"
+   ],
+   [
+    1191.0,
+    1196.0,
+    "Why did you betray me? Hello? 'Cause I hate you! Get him, guys!"
+   ],
+   {
+    "vo": "vo_end",
+    "src": 1204.6,
+    "crop": [
+     0,
+     0.6,
+     0.4,
+     0.4
+    ]
+   },
+   [
+    1205.8,
+    1207.45,
+    "That's what you get for betraying me, dog.",
+    {
+     "zoom": 1.18
+    }
+   ]
+  ]
+ },
+ "m03": {
+  "title": "CLASSMATES|BLEW IT UP?",
+  "preview": "out/prev/school.mkv",
+  "avatar_from": "m01",
+  "outro": [
+   "FULL VIDEO ON",
+   "@MakshaMC",
+   "I Built the Best Base",
+   "on My School SMP",
+   "CC BY, link in description"
+  ],
+  "outro_src": 10.0,
+  "hook": {
+   "q": "Did his classmates really blow up his Minecraft base...?",
+   "shout": "ON A SCHOOL SERVER?!",
+   "src": 4.0
+  },
+  "lines": {
+   "vo_end": "[tense] And he promised to keep sending people... for three days."
+  },
+  "parts": [
+   [
+    0.0,
+    4.75,
+    "On my school's Minecraft SMP, I was coming back home from a mining trip when..."
+   ],
+   [
+    6.25,
+    9.95,
+    "What? What happened to my base? My base was destroyed!"
+   ],
+   [
+    32.25,
+    39.2,
+    "I was being attacked by a group of my classmates. And because this was a hardcore Minecraft server, if I died once, I would be banned."
+   ],
+   [
+    321.45,
+    323.2,
+    "Well, you got a cool looking base here."
+   ],
+   [
+    327.25,
+    330.1,
+    "Yo, why would I want my base blown up? Who are you?"
+   ],
+   [
+    335.2,
+    339.4,
+    "I was the one who sent those people to blow up your base, and it's not gonna stop."
+   ],
+   [
+    369.45,
+    371.35,
+    "Why are there five people outside my base?",
+    {
+     "pic": 374.0
+    }
+   ],
+   [
+    382.3,
+    386.35,
+    "But if I wanted to survive and protect my base, I had to kill them all."
+   ],
+   {
+    "vo": "vo_end",
+    "src": 712.0
+   }
+  ]
+ },
+ "m04": {
+  "title": "ENTIRE CLASS|VS HIM?",
+  "preview": "out/prev/school.mkv",
+  "avatar_from": "m01",
+  "outro": [
+   "FULL VIDEO ON",
+   "@MakshaMC",
+   "I Built the Best Base",
+   "on My School SMP",
+   "CC BY, link in description"
+  ],
+  "outro_src": 10.0,
+  "hook": {
+   "q": "Did this Minecraft player really fight his entire class...?",
+   "shout": "THE NIGHT BEFORE AN EXAM?!",
+   "src": 1477.6
+  },
+  "lines": {
+   "vo_mid": "One mace... against the whole class."
+  },
+  "parts": [
+   [
+    1410.5,
+    1416.2,
+    "The only thing I had to do now was wait for Giraffy's army to come and defeat them once and for all.",
+    {
+     "pic": 1427.0
+    }
+   ],
+   [
+    1440.65,
+    1442.0,
+    "I brought the whole class here."
+   ],
+   {
+    "vo": "vo_mid",
+    "src": 1519.0
+   },
+   [
+    1478.9,
+    1481.1,
+    "Everyone help Nathan! Everyone help Nathan!"
+   ],
+   [
+    1696.1,
+    1700.5,
+    "You brought people here, why? Because that's the whole class."
+   ],
+   [
+    1712.95,
+    1716.95,
+    "You know what's worse, Maksha? It's a school night and there's an exam tomorrow."
+   ],
+   [
+    1731.9,
+    1734.8,
+    "Oh my god!"
+   ],
+   [
+    1931.4,
+    1932.8,
+    "Yo, I hope you get expelled!"
+   ],
+   [
+    1943.0,
+    1947.2,
+    "I actually hope you get expelled, bro. I hope you fail the exam tomorrow and everything."
+   ],
+   [
+    1948.5,
+    1952.9,
+    "I'ma see myself out, yeah? No, actually, you're gonna come with me."
+   ]
+  ]
+ },
+ "m05": {
+  "title": "1 HOUR|TO SURVIVE?",
+  "preview": "out/prev/leather.mkv",
+  "avatar_from": "m01",
+  "outro": [
+   "FULL VIDEO ON",
+   "@MakshaMC",
+   "Proving That Leather Armor",
+   "Can Beat Netherite",
+   "CC BY, link in description"
+  ],
+  "outro_src": 13.0,
+  "hook": {
+   "q": "Did this Minecraft player really survive three hunters for an hour...?",
+   "shout": "IN LEATHER ARMOR?!",
+   "src": 1124.3
+  },
+  "lines": {
+   "vo_end": "[tense] But a full netherite team... was still waiting."
+  },
+  "parts": [
+   [
+    1125.9,
+    1133.6,
+    "I decided to challenge a team to a 1v3. They had one hour to kill me, and if they failed to, I would force them to wear leather armor."
+   ],
+   [
+    1145.2,
+    1148.0,
+    "Alright, I didn't even start the timer before you potted up!"
+   ],
+   [
+    1149.85,
+    1151.55,
+    "We're not letting you convert us, bro."
+   ],
+   [
+    1172.5,
+    1175.6,
+    "Hi, bro! Hi, bro!"
+   ],
+   [
+    1224.25,
+    1225.9,
+    "Bro, he keeps popping!"
+   ],
+   [
+    1339.0,
+    1341.5,
+    ""
+   ],
+   [
+    1710.9,
+    1715.7,
+    "There's no way you guys both fell into the lava! Like, at the same time?"
+   ],
+   [
+    1730.0,
+    1737.1,
+    "I survived the one hour. Therefore, the three players who just hunted me down were forced to wear leather armor."
+   ],
+   [
+    1741.55,
+    1745.2,
+    "I was out of time, and Kibax's team was ready to fight us."
+   ],
+   {
+    "vo": "vo_end",
+    "src": 1784.0
+   }
+  ]
+ },
+ "m06": {
+  "title": "LEATHER BEATS|NETHERITE?",
+  "preview": "out/prev/leather.mkv",
+  "avatar_from": "m01",
+  "outro": [
+   "FULL VIDEO ON",
+   "@MakshaMC",
+   "Proving That Leather Armor",
+   "Can Beat Netherite",
+   "CC BY, link in description"
+  ],
+  "outro_src": 13.0,
+  "hook": {
+   "q": "Did this Minecraft player really try to beat full netherite...?",
+   "shout": "WITH LEATHER ARMOR?!",
+   "src": 12.0
+  },
+  "lines": {
+   "vo_end": "So did he get the whole server to wear leather?"
+  },
+  "parts": [
+   [
+    0.0,
+    3.95,
+    "If you put leather armor against netherite, leather would obviously lose."
+   ],
+   [
+    408.5,
+    413.8,
+    "I'll give you four days to prepare, and in that time, we're gonna fight."
+   ],
+   [
+    418.2,
+    420.9,
+    "So, leather versus netherite? Yes."
+   ],
+   [
+    1762.0,
+    1766.65,
+    "Leather beats netherite, and this fight was going to prove it once and for all."
+   ],
+   [
+    1775.1,
+    1779.1,
+    "What is this, bro? Dude, don't make fun of my army, bro!"
+   ],
+   [
+    1787.6,
+    1792.4,
+    "I brought five people to this battle because it's a five versus five. I want to make it fair for you."
+   ],
+   [
+    1815.9,
+    1818.0,
+    "Dude, you take like three hits to die, man!"
+   ],
+   [
+    1825.3,
+    1830.3,
+    "Yo, this guy's not healing! Oh, he popped! Get him!"
+   ],
+   [
+    2139.0,
+    2142.1,
+    "He walked right into that, bro! We won the fight!"
+   ],
+   [
+    2145.2,
+    2149.2,
+    "Yo, I'm not wearing that, bro. You will. That was the agreement, bro.",
+    {
+     "pic": 2153.0
+    }
+   ],
+   {
+    "vo": "vo_end",
+    "src": 2156.6
+   }
+  ]
+ }
+}

@@ -1,0 +1,55 @@
+name: clip
+on:
+  workflow_dispatch:
+    inputs:
+      url:     { description: "Video URL", required: true }
+      start:   { description: "Section start (mm:ss or hh:mm:ss)", default: "10:00" }
+      end:     { description: "Section end", default: "20:00" }
+      shorts:  { description: "Number of shorts", default: "1" }
+      layout:  { description: "blur | split | smart | crop", default: "blur" }
+      model:   { description: "Whisper model", default: "small" }
+      source_release: { description: "Optional: release tag holding source.mp4 (if YouTube blocks the runner)", default: "" }
+jobs:
+  clip:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      ENGINE_SHA: 0c48df45a18682b9637fe1e00305e16e310c1196
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Install ffmpeg, yt-dlp, engine
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu > /dev/null
+          pip install -q -U yt-dlp
+          pip install -q "auto-video-editor[speech,vision] @ git+https://github.com/kiy0ni/auto-video-editor@${ENGINE_SHA}"
+          git clone -q https://github.com/kiy0ni/auto-video-editor engine && git -C engine checkout -q $ENGINE_SHA
+      - name: Get the source video
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          mkdir -p work
+          if [ -n "${{ inputs.source_release }}" ]; then
+            gh release download "${{ inputs.source_release }}" -p source.mp4 -D work
+          else
+            yt-dlp -q --no-warnings -f "bv*[height<=1080][ext=mp4]+ba[ext=m4a]/b[height<=1080]" \
+              --download-sections "*${{ inputs.start }}-${{ inputs.end }}" --force-keyframes-at-cuts \
+              -o work/source.mp4 "${{ inputs.url }}"
+          fi
+          ls -la work
+      - name: Pick moments and render shorts
+        run: |
+          python engine/main.py work/source.mp4 -o work/out --preset gaming --no-highlight --no-clips \
+            --shorts ${{ inputs.shorts }} --layout ${{ inputs.layout }} --captions --caption-style karaoke \
+            --model ${{ inputs.model }} --language en --packs minecraft
+          find work/out -type f | head -50
+      - uses: actions/upload-artifact@v4
+        with:
+          name: clips
+          path: |
+            work/out/**/*.mp4
+            work/out/**/*.json
+            work/out/**/*.srt
+            work/out/**/*.jpg
+            work/out/**/*.png
+          retention-days: 7

@@ -1,0 +1,45 @@
+name: batch
+on:
+  workflow_dispatch:
+    inputs:
+      source_release: { description: "Release tag holding full.mp4", required: true }
+      only:           { description: "Optional: comma-separated clip ids (blank = all in clips.json)", default: "" }
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    outputs: { ids: "${{ steps.ids.outputs.ids }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - id: ids
+        run: |
+          if [ -n "${{ inputs.only }}" ]; then
+            echo "ids=$(echo '${{ inputs.only }}' | jq -Rc 'split(",")')" >> $GITHUB_OUTPUT
+          else
+            echo "ids=$(jq -c '[.[].id]' clips.json)" >> $GITHUB_OUTPUT
+          fi
+  render:
+    needs: list
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix: { id: "${{ fromJSON(needs.list.outputs.ids) }}" }
+    env:
+      ENGINE_SHA: 0c48df45a18682b9637fe1e00305e16e310c1196
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu > /dev/null
+          pip install -q "auto-video-editor[speech,vision] @ git+https://github.com/kiy0ni/auto-video-editor@${ENGINE_SHA}"
+          git clone -q https://github.com/kiy0ni/auto-video-editor engine && git -C engine checkout -q $ENGINE_SHA
+      - name: Get source
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh release download "${{ inputs.source_release }}" -p full.mp4 -D src
+      - name: Render ${{ matrix.id }}
+        run: python tools/render_one.py ${{ matrix.id }} src/full.mp4
+      - uses: actions/upload-artifact@v4
+        with: { name: "clip-${{ matrix.id }}", path: final/, retention-days: 7 }

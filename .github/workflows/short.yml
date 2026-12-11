@@ -1,0 +1,26 @@
+name: short
+on:
+  workflow_dispatch:
+    inputs:
+      spec:           { description: "Spec file", default: "shorts/d06/spec.json" }
+      source_release: { description: "Release tag holding full.mp4", default: "" }
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - name: Get source
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh release download "${{ inputs.source_release }}" -p full.mp4 -D src
+      - name: Build short
+        run: python tools/build_short.py "${{ inputs.spec }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: short
+          path: |
+            shorts/**/final.mp4
+            shorts/**/work/subs.ass
+          retention-days: 7

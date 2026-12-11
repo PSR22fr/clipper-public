@@ -1,0 +1,80 @@
+{
+ "title": "CLASSMATES|BLEW IT UP?",
+ "source": "src/full.mp4",
+ "segments": [
+  {
+   "kind": "vo",
+   "vo": "hook",
+   "src": 4.0,
+   "norm": false,
+   "gain_db": 6
+  },
+  {
+   "kind": "az",
+   "in": 0.0,
+   "out": 4.75
+  },
+  {
+   "kind": "az",
+   "in": 6.25,
+   "out": 9.95
+  },
+  {
+   "kind": "az",
+   "in": 32.25,
+   "out": 39.2
+  },
+  {
+   "kind": "az",
+   "in": 321.45,
+   "out": 323.2
+  },
+  {
+   "kind": "az",
+   "in": 327.25,
+   "out": 330.1
+  },
+  {
+   "kind": "az",
+   "in": 335.2,
+   "out": 339.4
+  },
+  {
+   "kind": "az",
+   "in": 369.45,
+   "out": 371.35,
+   "pic": 374.0
+  },
+  {
+   "kind": "az",
+   "in": 382.3,
+   "out": 386.35
+  },
+  {
+   "kind": "vo",
+   "vo": "vo_end",
+   "src": 712.0
+  },
+  {
+   "kind": "outro",
+   "vo": "vo_outro",
+   "dur": 4.0,
+   "src": 10.0,
+   "lines": [
+    "FULL VIDEO ON",
+    "@MakshaMC",
+    "I Built the Best Base",
+    "on My School SMP",
+    "CC BY, link in description"
+   ]
+  }
+ ],
+ "music": {
+  "file": "music.mp3",
+  "vol": 0.1
+ },
+ "whoosh": {
+  "file": "whoosh.mp3",
+  "vol": 0.35
+ }
+}

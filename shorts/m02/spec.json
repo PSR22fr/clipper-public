@@ -1,0 +1,121 @@
+{
+ "title": "HE SENT IN|A SPY?",
+ "source": "src/full.mp4",
+ "segments": [
+  {
+   "kind": "vo",
+   "vo": "hook",
+   "src": 1167.6,
+   "norm": false,
+   "gain_db": 6
+  },
+  {
+   "kind": "az",
+   "in": 1031.75,
+   "out": 1037.75,
+   "pic": 1056.0
+  },
+  {
+   "kind": "az",
+   "in": 1091.15,
+   "out": 1093.5,
+   "crop": [
+    0.3,
+    0.0,
+    0.4,
+    0.4
+   ]
+  },
+  {
+   "kind": "az",
+   "in": 1100.15,
+   "out": 1101.95,
+   "crop": [
+    0.3,
+    0.0,
+    0.4,
+    0.4
+   ]
+  },
+  {
+   "kind": "az",
+   "in": 1102.65,
+   "out": 1107.2,
+   "crop": [
+    0.3,
+    0.0,
+    0.4,
+    0.4
+   ]
+  },
+  {
+   "kind": "az",
+   "in": 1124.45,
+   "out": 1128.3,
+   "crop": [
+    0.3,
+    0.0,
+    0.4,
+    0.4
+   ]
+  },
+  {
+   "kind": "vo",
+   "vo": "vo_mid",
+   "src": 1135.0
+  },
+  {
+   "kind": "az",
+   "in": 1168.0,
+   "out": 1173.2
+  },
+  {
+   "kind": "az",
+   "in": 1181.0,
+   "out": 1183.4
+  },
+  {
+   "kind": "az",
+   "in": 1191.0,
+   "out": 1196.0
+  },
+  {
+   "kind": "vo",
+   "vo": "vo_end",
+   "src": 1204.6,
+   "crop": [
+    0,
+    0.6,
+    0.4,
+    0.4
+   ]
+  },
+  {
+   "kind": "az",
+   "in": 1205.8,
+   "out": 1207.45,
+   "zoom": 1.18
+  },
+  {
+   "kind": "outro",
+   "vo": "vo_outro",
+   "dur": 4.0,
+   "src": 9.0,
+   "lines": [
+    "FULL VIDEO ON",
+    "@MakshaMC",
+    "This God Mace",
+    "Shouldn’t Exist",
+    "CC BY, link in description"
+   ]
+  }
+ ],
+ "music": {
+  "file": "music.mp3",
+  "vol": 0.1
+ },
+ "whoosh": {
+  "file": "whoosh.mp3",
+  "vol": 0.35
+ }
+}

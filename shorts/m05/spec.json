@@ -1,0 +1,84 @@
+{
+ "title": "1 HOUR|TO SURVIVE?",
+ "source": "src/full.mp4",
+ "segments": [
+  {
+   "kind": "vo",
+   "vo": "hook",
+   "src": 1124.3,
+   "norm": false,
+   "gain_db": 6
+  },
+  {
+   "kind": "az",
+   "in": 1125.9,
+   "out": 1133.6
+  },
+  {
+   "kind": "az",
+   "in": 1145.2,
+   "out": 1148.0
+  },
+  {
+   "kind": "az",
+   "in": 1149.85,
+   "out": 1151.55
+  },
+  {
+   "kind": "az",
+   "in": 1172.5,
+   "out": 1175.6
+  },
+  {
+   "kind": "az",
+   "in": 1224.25,
+   "out": 1225.9
+  },
+  {
+   "kind": "az",
+   "in": 1339.0,
+   "out": 1341.5
+  },
+  {
+   "kind": "az",
+   "in": 1710.9,
+   "out": 1715.7
+  },
+  {
+   "kind": "az",
+   "in": 1730.0,
+   "out": 1737.1
+  },
+  {
+   "kind": "az",
+   "in": 1741.55,
+   "out": 1745.2
+  },
+  {
+   "kind": "vo",
+   "vo": "vo_end",
+   "src": 1784.0
+  },
+  {
+   "kind": "outro",
+   "vo": "vo_outro",
+   "dur": 4.0,
+   "src": 13.0,
+   "lines": [
+    "FULL VIDEO ON",
+    "@MakshaMC",
+    "Proving That Leather Armor",
+    "Can Beat Netherite",
+    "CC BY, link in description"
+   ]
+  }
+ ],
+ "music": {
+  "file": "music.mp3",
+  "vol": 0.1
+ },
+ "whoosh": {
+  "file": "whoosh.mp3",
+  "vol": 0.35
+ }
+}

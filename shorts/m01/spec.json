@@ -1,0 +1,115 @@
+{
+ "title": "HOSTAGE FOR|A GOD MACE?",
+ "source": "src/full.mp4",
+ "segments": [
+  {
+   "kind": "vo",
+   "vo": "hook",
+   "src": 1385.6,
+   "norm": false,
+   "gain_db": 6
+  },
+  {
+   "kind": "az",
+   "in": 8.8,
+   "out": 15.3
+  },
+  {
+   "kind": "az",
+   "in": 1378.58,
+   "out": 1385.5
+  },
+  {
+   "kind": "az",
+   "in": 1426.45,
+   "out": 1431.1,
+   "pic": 1396.5
+  },
+  {
+   "kind": "az",
+   "in": 1448.02,
+   "out": 1449.5
+  },
+  {
+   "kind": "az",
+   "in": 1453.1,
+   "out": 1454.12
+  },
+  {
+   "kind": "vo",
+   "vo": "vo_twist",
+   "src": 1455.8,
+   "crop": [
+    0,
+    0.6,
+    0.4,
+    0.4
+   ]
+  },
+  {
+   "kind": "az",
+   "in": 1481.1,
+   "out": 1484.6
+  },
+  {
+   "kind": "az",
+   "in": 1503.4,
+   "out": 1506.9
+  },
+  {
+   "kind": "az",
+   "in": 1519.9,
+   "out": 1523.0,
+   "zoom": 1.18
+  },
+  {
+   "kind": "az",
+   "in": 1632.6,
+   "out": 1634.9
+  },
+  {
+   "kind": "az",
+   "in": 1689.9,
+   "out": 1692.0
+  },
+  {
+   "kind": "az",
+   "in": 1703.9,
+   "out": 1705.1,
+   "pic": 1740.6
+  },
+  {
+   "kind": "az",
+   "in": 1706.9,
+   "out": 1708.3,
+   "pic": 1741.8
+  },
+  {
+   "kind": "az",
+   "in": 1710.28,
+   "out": 1712.88,
+   "pic": 1747.6
+  },
+  {
+   "kind": "outro",
+   "vo": "vo_outro",
+   "dur": 4.0,
+   "src": 9.0,
+   "lines": [
+    "FULL VIDEO ON",
+    "@MakshaMC",
+    "This God Mace",
+    "Shouldn’t Exist",
+    "CC BY, link in description"
+   ]
+  }
+ ],
+ "music": {
+  "file": "music.mp3",
+  "vol": 0.1
+ },
+ "whoosh": {
+  "file": "whoosh.mp3",
+  "vol": 0.35
+ }
+}

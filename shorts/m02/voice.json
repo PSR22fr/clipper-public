@@ -1,0 +1,10 @@
+{
+ "hook": {
+  "q": "Did this Minecraft player really send his teammate to the enemy...?",
+  "shout": "AS A SPY?!"
+ },
+ "lines": {
+  "vo_mid": "[low, sneaky] But he was following them... the whole time.",
+  "vo_end": "[tense] And to keep the secret... he had to smash his own teammate."
+ }
+}

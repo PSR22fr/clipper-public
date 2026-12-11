@@ -1,0 +1,85 @@
+{
+ "title": "ENTIRE CLASS|VS HIM?",
+ "source": "src/full.mp4",
+ "segments": [
+  {
+   "kind": "vo",
+   "vo": "hook",
+   "src": 1477.6,
+   "norm": false,
+   "gain_db": 6
+  },
+  {
+   "kind": "az",
+   "in": 1410.5,
+   "out": 1416.2,
+   "pic": 1427.0
+  },
+  {
+   "kind": "az",
+   "in": 1440.65,
+   "out": 1442.0
+  },
+  {
+   "kind": "vo",
+   "vo": "vo_mid",
+   "src": 1519.0
+  },
+  {
+   "kind": "az",
+   "in": 1478.9,
+   "out": 1481.1
+  },
+  {
+   "kind": "az",
+   "in": 1696.1,
+   "out": 1700.5
+  },
+  {
+   "kind": "az",
+   "in": 1712.95,
+   "out": 1716.95
+  },
+  {
+   "kind": "az",
+   "in": 1731.9,
+   "out": 1734.8
+  },
+  {
+   "kind": "az",
+   "in": 1931.4,
+   "out": 1932.8
+  },
+  {
+   "kind": "az",
+   "in": 1943.0,
+   "out": 1947.2
+  },
+  {
+   "kind": "az",
+   "in": 1948.5,
+   "out": 1952.9
+  },
+  {
+   "kind": "outro",
+   "vo": "vo_outro",
+   "dur": 4.0,
+   "src": 10.0,
+   "lines": [
+    "FULL VIDEO ON",
+    "@MakshaMC",
+    "I Built the Best Base",
+    "on My School SMP",
+    "CC BY, link in description"
+   ]
+  }
+ ],
+ "music": {
+  "file": "music.mp3",
+  "vol": 0.1
+ },
+ "whoosh": {
+  "file": "whoosh.mp3",
+  "vol": 0.35
+ }
+}

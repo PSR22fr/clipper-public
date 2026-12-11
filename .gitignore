@@ -1,0 +1,6 @@
+engine/
+test/
+*.mp4
+out/
+shorts/*/work/
+shorts/*/final.mp4
