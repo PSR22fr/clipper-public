@@ -1,0 +1,10 @@
+{
+ "voice": "am_puck",
+ "hook": {
+  "q": "Did his friend really betray him off this Minecraft cliff...?",
+  "shout": "LONG LIVE THE KING?!"
+ },
+ "lines": {
+  "vo_outro": "Watch the full video on Slmccl's channel."
+ }
+}

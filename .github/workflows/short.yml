@@ -3,18 +3,43 @@ on:
   workflow_dispatch:
     inputs:
       spec:           { description: "Spec file", default: "shorts/d06/spec.json" }
-      source_release: { description: "Release tag holding full.mp4", default: "" }
+      source_release: { description: "Release tag holding full.mp4 (whole video)", default: "" }
+      yt:             { description: "YouTube id to download on the runner", default: "" }
+      section:        { description: "Seconds A-B of the source the spec times start from (spec times are relative to A)", default: "" }
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - name: Install ffmpeg
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
       - name: Get source
         env: { GH_TOKEN: "${{ github.token }}" }
-        run: gh release download "${{ inputs.source_release }}" -p full.mp4 -D src
+        run: |
+          mkdir -p src
+          S="${{ inputs.section }}"
+          if [ -n "${{ inputs.yt }}" ]; then
+            pip install -q -U yt-dlp
+            yt-dlp -q --no-warnings -f "bv*[height<=1080][ext=mp4]+ba[ext=m4a]/b[height<=1080]" --merge-output-format mp4 \
+              ${S:+--download-sections "*$S" --force-keyframes-at-cuts} -o src/full.mp4 "https://www.youtube.com/watch?v=${{ inputs.yt }}"
+          else
+            gh release download "${{ inputs.source_release }}" -p full.mp4 -D src
+            if [ -n "$S" ]; then
+              ffmpeg -v error -ss "${S%-*}" -to "${S#*-}" -i src/full.mp4 -c:v libx264 -preset veryfast -crf 18 -c:a aac src/cut.mp4 && mv src/cut.mp4 src/full.mp4
+            fi
+          fi
+          ls -la src
+      - name: Kokoro voice
+        run: |
+          D=$(dirname "${{ inputs.spec }}")
+          if [ -f "$D/voice.json" ] && [ ! -f "$D/assets/hook.mp3" ]; then
+            pip install -q kokoro-onnx soundfile
+            mkdir -p models
+            curl -sL -o models/kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
+            curl -sL -o models/voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
+            python tools/kokoro_vo.py "$D"
+          fi
       - name: Build short
         run: python tools/build_short.py "${{ inputs.spec }}"
       - uses: actions/upload-artifact@v4
@@ -23,4 +48,5 @@ jobs:
           path: |
             shorts/**/final.mp4
             shorts/**/work/subs.ass
-          retention-days: 7
+            shorts/**/upload.json
+          retention-days: 14

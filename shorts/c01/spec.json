@@ -1,0 +1,65 @@
+{
+ "title": "CLIFF BETRAYAL|IN MINECRAFT?!",
+ "source": "src/full.mp4",
+ "segments": [
+  {
+   "kind": "vo",
+   "vo": "hook",
+   "src": 21.2,
+   "norm": false,
+   "gain_db": 6
+  },
+  {
+   "kind": "az",
+   "in": 3.8,
+   "out": 8.2
+  },
+  {
+   "kind": "az",
+   "in": 8.2,
+   "out": 11.6
+  },
+  {
+   "kind": "az",
+   "in": 11.6,
+   "out": 17.1
+  },
+  {
+   "kind": "az",
+   "in": 17.1,
+   "out": 21.2
+  },
+  {
+   "kind": "az",
+   "in": 21.2,
+   "out": 32.6,
+   "zoom": 1.18
+  },
+  {
+   "kind": "az",
+   "in": 32.6,
+   "out": 37.9
+  },
+  {
+   "kind": "outro",
+   "vo": "vo_outro",
+   "dur": 4.0,
+   "src": 21.2,
+   "lines": [
+    "FULL VIDEO ON",
+    "@Slmccl",
+    "Minecraft, but if one",
+    "person dies everyone …",
+    "CC BY, link in description"
+   ]
+  }
+ ],
+ "music": {
+  "file": "music.mp3",
+  "vol": 0.1
+ },
+ "whoosh": {
+  "file": "whoosh.mp3",
+  "vol": 0.35
+ }
+}
