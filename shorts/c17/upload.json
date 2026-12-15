@@ -1,0 +1,41 @@
+{
+ "id": "c17",
+ "title": "How the oldest Minecraft anarchy server survived the FBI",
+ "source": "GoH5ztuUmzU",
+ "section": "978-1032",
+ "description": "Clip from \"exploring the history of 2b2t with FitMC...\" by ohnepixel (@ohnepixel).\nFull video: https://www.youtube.com/watch?v=GoH5ztuUmzU\nLicensed under Creative Commons Attribution (CC BY). Edited (cut, captions, voiceover) by Patched Soon.\n\n#minecraft #shorts",
+ "licence_checked": "2026-12-15T23:26:31+0545",
+ "license": "Creative Commons Attribution license (reuse allowed)",
+ "cuts": [
+  {
+   "in": 981.6,
+   "out": 991.4,
+   "says": "To my knowledge, 2b2t is the only Minecraft server that's been under investigation by multiple government agencies in the United States.",
+   "zoom": false
+  },
+  {
+   "in": 991.6,
+   "out": 1000.1,
+   "says": "Are you serious? Because yeah, in the in the 2010s, uh, someone threatened Obama. So, we were under investigation by Secret Service.",
+   "zoom": false
+  },
+  {
+   "in": 1000.3,
+   "out": 1010.2,
+   "says": "And then in 2016, 2B2T was under investigation by the United States Department of Homeland Security because to my knowledge because",
+   "zoom": false
+  },
+  {
+   "in": 1011.3,
+   "out": 1019.0,
+   "says": "someone had programmed a Google bot to be logged into the server where if you were in public chat, you could tell the Google bot to just Google whatever.",
+   "zoom": true
+  },
+  {
+   "in": 1019.3,
+   "out": 1029.4,
+   "says": "And as you can imagine, that caused problems very quickly and they had to kind of figure out where these searches were coming from. And it was a 2B2T bot.",
+   "zoom": false
+  }
+ ]
+}

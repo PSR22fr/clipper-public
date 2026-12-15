@@ -1,0 +1,60 @@
+{
+ "title": "FBI ON 2B2T?|CRAZY SECRETS",
+ "source": "src/full.mp4",
+ "segments": [
+  {
+   "kind": "vo",
+   "vo": "hook",
+   "src": 13.6,
+   "norm": false,
+   "gain_db": 6
+  },
+  {
+   "kind": "az",
+   "in": 3.6,
+   "out": 13.4
+  },
+  {
+   "kind": "az",
+   "in": 13.6,
+   "out": 22.1
+  },
+  {
+   "kind": "az",
+   "in": 22.3,
+   "out": 32.2
+  },
+  {
+   "kind": "az",
+   "in": 33.3,
+   "out": 41.0,
+   "zoom": 1.18
+  },
+  {
+   "kind": "az",
+   "in": 41.3,
+   "out": 51.4
+  },
+  {
+   "kind": "outro",
+   "vo": "vo_outro",
+   "dur": 4.0,
+   "src": 13.6,
+   "lines": [
+    "FULL VIDEO ON",
+    "@ohnepixel",
+    "exploring the history",
+    "of 2b2t with FitMC...",
+    "CC BY, link in description"
+   ]
+  }
+ ],
+ "music": {
+  "file": "music.mp3",
+  "vol": 0.1
+ },
+ "whoosh": {
+  "file": "whoosh.mp3",
+  "vol": 0.35
+ }
+}
