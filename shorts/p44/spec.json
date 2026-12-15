@@ -1,0 +1,70 @@
+{
+ "title": "REZERO MOD|IS PAINFUL",
+ "source": "src/full.mp4",
+ "segments": [
+  {
+   "kind": "vo",
+   "vo": "hook",
+   "src": 1867.6,
+   "norm": false,
+   "gain_db": 6
+  },
+  {
+   "kind": "az",
+   "in": 3.0,
+   "out": 5.2
+  },
+  {
+   "kind": "az",
+   "in": 14.6,
+   "out": 18.5
+  },
+  {
+   "kind": "az",
+   "in": 19.3,
+   "out": 25.9
+  },
+  {
+   "kind": "az",
+   "in": 1765.4,
+   "out": 1770.4
+  },
+  {
+   "kind": "az",
+   "in": 1785.1,
+   "out": 1789.0
+  },
+  {
+   "kind": "az",
+   "in": 1849.0,
+   "out": 1856.1
+  },
+  {
+   "kind": "az",
+   "in": 1866.6,
+   "out": 1869.5,
+   "zoom": 1.18
+  },
+  {
+   "kind": "outro",
+   "vo": "vo_outro",
+   "dur": 4.0,
+   "src": 1867.6,
+   "lines": [
+    "FULL VIDEO ON",
+    "@SirPissPants",
+    "The ReZero Mod in",
+    "Minecraft is Painful",
+    "CC BY, link in description"
+   ]
+  }
+ ],
+ "music": {
+  "file": "music.mp3",
+  "vol": 0.1
+ },
+ "whoosh": {
+  "file": "whoosh.mp3",
+  "vol": 0.35
+ }
+}

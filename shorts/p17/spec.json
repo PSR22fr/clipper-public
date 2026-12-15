@@ -1,0 +1,70 @@
+{
+ "title": "MINECRAFT BUT|IT’S ROUND?",
+ "source": "src/full.mp4",
+ "segments": [
+  {
+   "kind": "vo",
+   "vo": "hook",
+   "src": 87.4,
+   "norm": false,
+   "gain_db": 6
+  },
+  {
+   "kind": "az",
+   "in": 3.6,
+   "out": 7.7
+  },
+  {
+   "kind": "az",
+   "in": 7.7,
+   "out": 10.4
+  },
+  {
+   "kind": "az",
+   "in": 14.6,
+   "out": 19.3
+  },
+  {
+   "kind": "az",
+   "in": 82.7,
+   "out": 87.4
+  },
+  {
+   "kind": "az",
+   "in": 87.4,
+   "out": 94.6,
+   "zoom": 1.18
+  },
+  {
+   "kind": "az",
+   "in": 100.3,
+   "out": 102.7
+  },
+  {
+   "kind": "az",
+   "in": 123.9,
+   "out": 126.9
+  },
+  {
+   "kind": "outro",
+   "vo": "vo_outro",
+   "dur": 4.0,
+   "src": 87.4,
+   "lines": [
+    "FULL VIDEO ON",
+    "@_Bandi",
+    "Minecraft but",
+    "EVERYTHING is round?",
+    "CC BY, link in description"
+   ]
+  }
+ ],
+ "music": {
+  "file": "music.mp3",
+  "vol": 0.1
+ },
+ "whoosh": {
+  "file": "whoosh.mp3",
+  "vol": 0.35
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "title": "HE JOINED|HIS HUNTERS",
+ "source": "src/full.mp4",
+ "segments": [
+  {
+   "kind": "vo",
+   "vo": "hook",
+   "src": 2557.5,
+   "norm": false,
+   "gain_db": 6
+  },
+  {
+   "kind": "az",
+   "in": 3.6,
+   "out": 5.8
+  },
+  {
+   "kind": "az",
+   "in": 17.2,
+   "out": 21.2
+  },
+  {
+   "kind": "az",
+   "in": 111.1,
+   "out": 114.6
+  },
+  {
+   "kind": "az",
+   "in": 147.7,
+   "out": 153.4
+  },
+  {
+   "kind": "az",
+   "in": 218.4,
+   "out": 220.5
+  },
+  {
+   "kind": "az",
+   "in": 1480.6,
+   "out": 1486.1
+  },
+  {
+   "kind": "az",
+   "in": 2557.2,
+   "out": 2559.7,
+   "zoom": 1.18
+  },
+  {
+   "kind": "outro",
+   "vo": "vo_outro",
+   "dur": 4.0,
+   "src": 2557.5,
+   "lines": [
+    "FULL VIDEO ON",
+    "@MakshaMC",
+    "I Became a Minecraft",
+    "Serial Killer",
+    "CC BY, link in description"
+   ]
+  }
+ ],
+ "music": {
+  "file": "music.mp3",
+  "vol": 0.1
+ },
+ "whoosh": {
+  "file": "whoosh.mp3",
+  "vol": 0.35
+ }
+}

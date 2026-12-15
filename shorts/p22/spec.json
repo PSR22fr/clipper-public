@@ -1,0 +1,65 @@
+{
+ "title": "POTIONS VS|THE DRAGON",
+ "source": "src/full.mp4",
+ "segments": [
+  {
+   "kind": "vo",
+   "vo": "hook",
+   "src": 1738.6,
+   "norm": false,
+   "gain_db": 6
+  },
+  {
+   "kind": "az",
+   "in": 3.4,
+   "out": 5.2
+  },
+  {
+   "kind": "az",
+   "in": 14.2,
+   "out": 20.3
+  },
+  {
+   "kind": "az",
+   "in": 1376.6,
+   "out": 1384.6
+  },
+  {
+   "kind": "az",
+   "in": 1651.0,
+   "out": 1661.4
+  },
+  {
+   "kind": "az",
+   "in": 1730.4,
+   "out": 1739.9,
+   "zoom": 1.18
+  },
+  {
+   "kind": "az",
+   "in": 1762.1,
+   "out": 1772.8
+  },
+  {
+   "kind": "outro",
+   "vo": "vo_outro",
+   "dur": 4.0,
+   "src": 1738.6,
+   "lines": [
+    "FULL VIDEO ON",
+    "@MetiMC",
+    "Can I Beat Minecraft",
+    "ONLY using Potions?",
+    "CC BY, link in description"
+   ]
+  }
+ ],
+ "music": {
+  "file": "music.mp3",
+  "vol": 0.1
+ },
+ "whoosh": {
+  "file": "whoosh.mp3",
+  "vol": 0.35
+ }
+}

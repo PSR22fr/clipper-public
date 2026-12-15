@@ -1,0 +1,75 @@
+{
+ "title": "100 DAYS|HARDCORE",
+ "source": "src/full.mp4",
+ "segments": [
+  {
+   "kind": "vo",
+   "vo": "hook",
+   "src": 2800.0,
+   "norm": false,
+   "gain_db": 6
+  },
+  {
+   "kind": "az",
+   "in": 3.9,
+   "out": 6.6
+  },
+  {
+   "kind": "az",
+   "in": 36.6,
+   "out": 39.0
+  },
+  {
+   "kind": "az",
+   "in": 157.4,
+   "out": 160.3
+  },
+  {
+   "kind": "az",
+   "in": 191.9,
+   "out": 196.7
+  },
+  {
+   "kind": "az",
+   "in": 339.0,
+   "out": 343.7
+  },
+  {
+   "kind": "az",
+   "in": 1087.0,
+   "out": 1090.2
+  },
+  {
+   "kind": "az",
+   "in": 1484.8,
+   "out": 1490.6,
+   "zoom": 1.18
+  },
+  {
+   "kind": "az",
+   "in": 2799.7,
+   "out": 2804.8
+  },
+  {
+   "kind": "outro",
+   "vo": "vo_outro",
+   "dur": 4.0,
+   "src": 2800.0,
+   "lines": [
+    "FULL VIDEO ON",
+    "@MotionUMC",
+    "I Survived 100 Days of",
+    "Hardcore Minecraft",
+    "CC BY, link in description"
+   ]
+  }
+ ],
+ "music": {
+  "file": "music.mp3",
+  "vol": 0.1
+ },
+ "whoosh": {
+  "file": "whoosh.mp3",
+  "vol": 0.35
+ }
+}

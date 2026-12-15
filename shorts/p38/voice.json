@@ -1,0 +1,10 @@
+{
+ "voice": "am_puck",
+ "hook": {
+  "q": "Did this Minecraft player really let his chat control the world...?",
+  "shout": "WITHERS EVERYWHERE?!"
+ },
+ "lines": {
+  "vo_outro": "Watch the full video on Call Me Kevin's channel."
+ }
+}

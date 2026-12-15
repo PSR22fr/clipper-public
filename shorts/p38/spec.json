@@ -1,0 +1,60 @@
+{
+ "title": "HIS CHAT|RUINED HIM",
+ "source": "src/full.mp4",
+ "segments": [
+  {
+   "kind": "vo",
+   "vo": "hook",
+   "src": 368.6,
+   "norm": false,
+   "gain_db": 6
+  },
+  {
+   "kind": "az",
+   "in": 3.3,
+   "out": 11.1
+  },
+  {
+   "kind": "az",
+   "in": 14.0,
+   "out": 22.0
+  },
+  {
+   "kind": "az",
+   "in": 64.6,
+   "out": 74.9
+  },
+  {
+   "kind": "az",
+   "in": 314.7,
+   "out": 323.1
+  },
+  {
+   "kind": "az",
+   "in": 367.8,
+   "out": 379.2,
+   "zoom": 1.18
+  },
+  {
+   "kind": "outro",
+   "vo": "vo_outro",
+   "dur": 4.0,
+   "src": 368.6,
+   "lines": [
+    "FULL VIDEO ON",
+    "@CallMeKevin",
+    "Minecraft but it’s",
+    "destroyed by mods",
+    "CC BY, link in description"
+   ]
+  }
+ ],
+ "music": {
+  "file": "music.mp3",
+  "vol": 0.1
+ },
+ "whoosh": {
+  "file": "whoosh.mp3",
+  "vol": 0.35
+ }
+}

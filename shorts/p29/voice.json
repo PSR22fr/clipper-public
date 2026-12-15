@@ -1,0 +1,10 @@
+{
+ "voice": "am_puck",
+ "hook": {
+  "q": "Did this Minecraft player really find the End portal right under his house...?",
+  "shout": "UNDER MY HOUSE?!"
+ },
+ "lines": {
+  "vo_outro": "Watch the full video on Call Me Kevin's channel."
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "title": "TRAPPED IN|BEDROCK?",
+ "source": "src/full.mp4",
+ "segments": [
+  {
+   "kind": "vo",
+   "vo": "hook",
+   "src": 3.8,
+   "norm": false,
+   "gain_db": 6
+  },
+  {
+   "kind": "az",
+   "in": 3.8,
+   "out": 6.0
+  },
+  {
+   "kind": "az",
+   "in": 8.6,
+   "out": 12.1
+  },
+  {
+   "kind": "az",
+   "in": 12.6,
+   "out": 16.8
+  },
+  {
+   "kind": "az",
+   "in": 17.4,
+   "out": 21.6
+  },
+  {
+   "kind": "az",
+   "in": 21.7,
+   "out": 24.3
+  },
+  {
+   "kind": "az",
+   "in": 25.2,
+   "out": 27.5
+  },
+  {
+   "kind": "az",
+   "in": 28.1,
+   "out": 31.5
+  },
+  {
+   "kind": "az",
+   "in": 32.3,
+   "out": 34.3
+  },
+  {
+   "kind": "az",
+   "in": 44.7,
+   "out": 47.0,
+   "zoom": 1.18
+  },
+  {
+   "kind": "outro",
+   "vo": "vo_outro",
+   "dur": 4.0,
+   "src": 3.8,
+   "lines": [
+    "FULL VIDEO ON",
+    "@adrienss",
+    "I Made 100 Players",
+    "Simulate a NARUTO Civ…",
+    "CC BY, link in description"
+   ]
+  }
+ ],
+ "music": {
+  "file": "music.mp3",
+  "vol": 0.1
+ },
+ "whoosh": {
+  "file": "whoosh.mp3",
+  "vol": 0.35
+ }
+}

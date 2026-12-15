@@ -1,0 +1,10 @@
+{
+ "voice": "am_puck",
+ "hook": {
+  "q": "Can you really beat the Minecraft dragon with only potions...?",
+  "shout": "ONLY POTIONS?!"
+ },
+ "lines": {
+  "vo_outro": "Watch the full video on MetMC's channel."
+ }
+}

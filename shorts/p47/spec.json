@@ -1,0 +1,65 @@
+{
+ "title": "EF5 TORNADO|DESTROYED TOWN",
+ "source": "src/full.mp4",
+ "segments": [
+  {
+   "kind": "vo",
+   "vo": "hook",
+   "src": 180.4,
+   "norm": false,
+   "gain_db": 6
+  },
+  {
+   "kind": "az",
+   "in": 3.5,
+   "out": 7.7
+  },
+  {
+   "kind": "az",
+   "in": 9.0,
+   "out": 13.5
+  },
+  {
+   "kind": "az",
+   "in": 16.2,
+   "out": 22.3
+  },
+  {
+   "kind": "az",
+   "in": 26.9,
+   "out": 34.3,
+   "zoom": 1.18
+  },
+  {
+   "kind": "az",
+   "in": 180.4,
+   "out": 187.0
+  },
+  {
+   "kind": "az",
+   "in": 231.0,
+   "out": 234.9
+  },
+  {
+   "kind": "outro",
+   "vo": "vo_outro",
+   "dur": 4.0,
+   "src": 180.4,
+   "lines": [
+    "FULL VIDEO ON",
+    "@Luka_Andrews",
+    "I Survived a EF5",
+    "Tornado in Minecraft",
+    "CC BY, link in description"
+   ]
+  }
+ ],
+ "music": {
+  "file": "music.mp3",
+  "vol": 0.1
+ },
+ "whoosh": {
+  "file": "whoosh.mp3",
+  "vol": 0.35
+ }
+}

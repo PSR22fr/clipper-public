@@ -1,8 +1,8 @@
 {
  "voice": "am_puck",
  "hook": {
-  "q": "Did this Minecraft player survive a massive realistic tornado?",
-  "shout": "HE DIED!"
+  "q": "Did this house really survive a giant Minecraft tornado...?",
+  "shout": "HALF OF IT IS GONE?!"
  },
  "lines": {
   "vo_outro": "Watch the full video on Luka Andrews's channel."

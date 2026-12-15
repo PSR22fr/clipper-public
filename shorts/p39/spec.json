@@ -1,0 +1,65 @@
+{
+ "title": "DIAMONDS?|HARDCORE",
+ "source": "src/full.mp4",
+ "segments": [
+  {
+   "kind": "vo",
+   "vo": "hook",
+   "src": 4.1,
+   "norm": false,
+   "gain_db": 6
+  },
+  {
+   "kind": "az",
+   "in": 3.9,
+   "out": 11.2
+  },
+  {
+   "kind": "az",
+   "in": 16.2,
+   "out": 22.9
+  },
+  {
+   "kind": "az",
+   "in": 34.8,
+   "out": 36.8
+  },
+  {
+   "kind": "az",
+   "in": 52.6,
+   "out": 57.5
+  },
+  {
+   "kind": "az",
+   "in": 88.7,
+   "out": 95.2
+  },
+  {
+   "kind": "az",
+   "in": 95.9,
+   "out": 101.6,
+   "zoom": 1.18
+  },
+  {
+   "kind": "outro",
+   "vo": "vo_outro",
+   "dur": 4.0,
+   "src": 4.1,
+   "lines": [
+    "FULL VIDEO ON",
+    "@CallMeKevin",
+    "Hardcore Minecraft is",
+    "both a horrible and f…",
+    "CC BY, link in description"
+   ]
+  }
+ ],
+ "music": {
+  "file": "music.mp3",
+  "vol": 0.1
+ },
+ "whoosh": {
+  "file": "whoosh.mp3",
+  "vol": 0.35
+ }
+}

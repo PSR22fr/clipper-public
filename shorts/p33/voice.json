@@ -1,0 +1,10 @@
+{
+ "voice": "am_puck",
+ "hook": {
+  "q": "Did this Minecraft player really fight off his own classmates...?",
+  "shout": "THE WHOLE CLASS?!"
+ },
+ "lines": {
+  "vo_outro": "Watch the full video on Maksha's channel."
+ }
+}

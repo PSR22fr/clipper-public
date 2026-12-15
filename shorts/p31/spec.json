@@ -1,0 +1,65 @@
+{
+ "title": "FIRST TIME|HARDCORE",
+ "source": "src/full.mp4",
+ "segments": [
+  {
+   "kind": "vo",
+   "vo": "hook",
+   "src": 213.4,
+   "norm": false,
+   "gain_db": 6
+  },
+  {
+   "kind": "az",
+   "in": 0.1,
+   "out": 3.2
+  },
+  {
+   "kind": "az",
+   "in": 3.9,
+   "out": 9.1
+  },
+  {
+   "kind": "az",
+   "in": 33.2,
+   "out": 38.6
+  },
+  {
+   "kind": "az",
+   "in": 192.2,
+   "out": 200.2
+  },
+  {
+   "kind": "az",
+   "in": 213.4,
+   "out": 214.7,
+   "zoom": 1.18
+  },
+  {
+   "kind": "az",
+   "in": 215.1,
+   "out": 221.8
+  },
+  {
+   "kind": "outro",
+   "vo": "vo_outro",
+   "dur": 4.0,
+   "src": 213.4,
+   "lines": [
+    "FULL VIDEO ON",
+    "@MrSlyMC",
+    "I Survived My FIRST",
+    "100 Days In Hardcore …",
+    "CC BY, link in description"
+   ]
+  }
+ ],
+ "music": {
+  "file": "music.mp3",
+  "vol": 0.1
+ },
+ "whoosh": {
+  "file": "whoosh.mp3",
+  "vol": 0.35
+ }
+}

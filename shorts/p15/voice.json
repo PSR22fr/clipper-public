@@ -1,8 +1,8 @@
 {
  "voice": "am_puck",
  "hook": {
-  "q": "Did this Minecraft player really survive a massive tornado in a dirt house?",
-  "shout": "DIRT IS GOATED!"
+  "q": "Can a dirt house really survive the biggest Minecraft tornado...?",
+  "shout": "A DIRT HOUSE?!"
  },
  "lines": {
   "vo_outro": "Watch the full video on SirSam's channel."

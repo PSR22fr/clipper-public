@@ -1,0 +1,10 @@
+{
+ "voice": "am_puck",
+ "hook": {
+  "q": "Did this Minecraft server fail because of one simple potato farming mistake...?",
+  "shout": "IN A FEW HOURS?!"
+ },
+ "lines": {
+  "vo_outro": "Watch the full video on KingGame2000's channel."
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "voice": "am_puck",
+ "hook": {
+  "q": "Did this Minecraft player survive the pain of the Re Zero mod...?",
+  "shout": "BACK IN TIME?!"
+ },
+ "lines": {
+  "vo_outro": "Watch the full video on Cheese Overlord's channel."
+ }
+}

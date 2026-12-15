@@ -1,0 +1,65 @@
+{
+ "title": "KILLING GODS|IN MINECRAFT",
+ "source": "src/full.mp4",
+ "segments": [
+  {
+   "kind": "vo",
+   "vo": "hook",
+   "src": 2244.2,
+   "norm": false,
+   "gain_db": 6
+  },
+  {
+   "kind": "az",
+   "in": 3.6,
+   "out": 11.4
+  },
+  {
+   "kind": "az",
+   "in": 1484.8,
+   "out": 1490.6
+  },
+  {
+   "kind": "az",
+   "in": 2001.8,
+   "out": 2007.8
+  },
+  {
+   "kind": "az",
+   "in": 2192.4,
+   "out": 2198.6
+  },
+  {
+   "kind": "az",
+   "in": 2244.2,
+   "out": 2250.8,
+   "zoom": 1.18
+  },
+  {
+   "kind": "az",
+   "in": 2414.3,
+   "out": 2423.5
+  },
+  {
+   "kind": "outro",
+   "vo": "vo_outro",
+   "dur": 4.0,
+   "src": 2244.2,
+   "lines": [
+    "FULL VIDEO ON",
+    "@MakshaMC",
+    "I Became a Minecraft",
+    "God Of War",
+    "CC BY, link in description"
+   ]
+  }
+ ],
+ "music": {
+  "file": "music.mp3",
+  "vol": 0.1
+ },
+ "whoosh": {
+  "file": "whoosh.mp3",
+  "vol": 0.35
+ }
+}

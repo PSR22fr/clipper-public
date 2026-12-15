@@ -1,0 +1,10 @@
+{
+ "voice": "am_puck",
+ "hook": {
+  "q": "Did this Minecraft player really join the team that was hunting him...?",
+  "shout": "AND BECAME THE LEADER?!"
+ },
+ "lines": {
+  "vo_outro": "Watch the full video on Maksha's channel."
+ }
+}

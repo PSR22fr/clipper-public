@@ -1,0 +1,10 @@
+{
+ "voice": "am_puck",
+ "hook": {
+  "q": "Did this Minecraft speedrunner actually trick six hunters using a void trap...?",
+  "shout": "WITH ONE GLITCH?!"
+ },
+ "lines": {
+  "vo_outro": "Watch the full video on Ploomsy's channel."
+ }
+}

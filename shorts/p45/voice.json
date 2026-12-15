@@ -1,0 +1,10 @@
+{
+ "voice": "am_puck",
+ "hook": {
+  "q": "Did this Minecraft player really trap his friend in bedrock for coins?",
+  "shout": "TRAP HIM NOW!"
+ },
+ "lines": {
+  "vo_outro": "Watch the full video on Adriens's channel."
+ }
+}

@@ -1,8 +1,8 @@
 {
  "voice": "am_puck",
  "hook": {
-  "q": "Can a Minecraft player beat the game using only mob drops?",
-  "shout": "IT IS IMPOSSIBLE!"
+  "q": "Can you really beat Minecraft using only mob drops...?",
+  "shout": "ONLY MOB DROPS?!"
  },
  "lines": {
   "vo_outro": "Watch the full video on MetMC's channel."

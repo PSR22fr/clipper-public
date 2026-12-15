@@ -1,0 +1,70 @@
+{
+ "title": "KEYS STORED|IN PLAIN TEXT?",
+ "source": "src/full.mp4",
+ "segments": [
+  {
+   "kind": "vo",
+   "vo": "hook",
+   "src": 24.4,
+   "norm": false,
+   "gain_db": 6
+  },
+  {
+   "kind": "az",
+   "in": 3.9,
+   "out": 6.2
+  },
+  {
+   "kind": "az",
+   "in": 8.3,
+   "out": 12.8
+  },
+  {
+   "kind": "az",
+   "in": 16.7,
+   "out": 24.1
+  },
+  {
+   "kind": "az",
+   "in": 24.4,
+   "out": 25.8,
+   "zoom": 1.18
+  },
+  {
+   "kind": "az",
+   "in": 25.8,
+   "out": 31.2
+  },
+  {
+   "kind": "az",
+   "in": 31.2,
+   "out": 33.6
+  },
+  {
+   "kind": "az",
+   "in": 33.6,
+   "out": 41.4
+  },
+  {
+   "kind": "outro",
+   "vo": "vo_outro",
+   "dur": 4.0,
+   "src": 24.4,
+   "lines": [
+    "FULL VIDEO ON",
+    "@Aizistral",
+    "Minecraft 1.19.84 Is",
+    "This War?",
+    "CC BY, link in description"
+   ]
+  }
+ ],
+ "music": {
+  "file": "music.mp3",
+  "vol": 0.1
+ },
+ "whoosh": {
+  "file": "whoosh.mp3",
+  "vol": 0.35
+ }
+}

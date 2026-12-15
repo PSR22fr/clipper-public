@@ -1,0 +1,65 @@
+{
+ "title": "BURNED THE|PALE GARDEN?",
+ "source": "src/full.mp4",
+ "segments": [
+  {
+   "kind": "vo",
+   "vo": "hook",
+   "src": 3271.9,
+   "norm": false,
+   "gain_db": 6
+  },
+  {
+   "kind": "az",
+   "in": 3.2,
+   "out": 5.9
+  },
+  {
+   "kind": "az",
+   "in": 25.7,
+   "out": 32.5
+  },
+  {
+   "kind": "az",
+   "in": 308.0,
+   "out": 313.8
+  },
+  {
+   "kind": "az",
+   "in": 324.7,
+   "out": 327.8
+  },
+  {
+   "kind": "az",
+   "in": 1630.2,
+   "out": 1632.7
+  },
+  {
+   "kind": "az",
+   "in": 3270.3,
+   "out": 3275.0,
+   "zoom": 1.18
+  },
+  {
+   "kind": "outro",
+   "vo": "vo_outro",
+   "dur": 4.0,
+   "src": 3271.9,
+   "lines": [
+    "FULL VIDEO ON",
+    "@RileyTastic",
+    "I Survived 100 DAYS In",
+    "Minecraft’s PALE GARD…",
+    "CC BY, link in description"
+   ]
+  }
+ ],
+ "music": {
+  "file": "music.mp3",
+  "vol": 0.1
+ },
+ "whoosh": {
+  "file": "whoosh.mp3",
+  "vol": 0.35
+ }
+}

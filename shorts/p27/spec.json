@@ -1,0 +1,75 @@
+{
+ "title": "WORST SERVER|EVER?",
+ "source": "src/full.mp4",
+ "segments": [
+  {
+   "kind": "vo",
+   "vo": "hook",
+   "src": 86.7,
+   "norm": false,
+   "gain_db": 6
+  },
+  {
+   "kind": "az",
+   "in": 3.7,
+   "out": 8.0
+  },
+  {
+   "kind": "az",
+   "in": 54.1,
+   "out": 57.8
+  },
+  {
+   "kind": "az",
+   "in": 78.9,
+   "out": 83.6
+  },
+  {
+   "kind": "az",
+   "in": 86.7,
+   "out": 88.0,
+   "zoom": 1.18
+  },
+  {
+   "kind": "az",
+   "in": 132.7,
+   "out": 135.8
+  },
+  {
+   "kind": "az",
+   "in": 287.2,
+   "out": 289.7
+  },
+  {
+   "kind": "az",
+   "in": 294.9,
+   "out": 298.2
+  },
+  {
+   "kind": "az",
+   "in": 302.9,
+   "out": 307.4
+  },
+  {
+   "kind": "outro",
+   "vo": "vo_outro",
+   "dur": 4.0,
+   "src": 86.7,
+   "lines": [
+    "FULL VIDEO ON",
+    "@KingGame2000",
+    "How NOT To Make A",
+    "Minecraft SMP",
+    "CC BY, link in description"
+   ]
+  }
+ ],
+ "music": {
+  "file": "music.mp3",
+  "vol": 0.1
+ },
+ "whoosh": {
+  "file": "whoosh.mp3",
+  "vol": 0.35
+ }
+}

@@ -1,8 +1,8 @@
 {
  "voice": "am_puck",
  "hook": {
-  "q": "Did this Minecraft player really download every single troll mod?",
-  "shout": "HE ONE-HIT A COW?!"
+  "q": "Did this Minecraft player really download every single troll mod...?",
+  "shout": "EVERY SINGLE ONE?!"
  },
  "lines": {
   "vo_outro": "Watch the full video on Bandi's channel."

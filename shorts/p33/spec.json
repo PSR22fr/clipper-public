@@ -1,0 +1,75 @@
+{
+ "title": "HIS CLASS|ATTACKED HIM",
+ "source": "src/full.mp4",
+ "segments": [
+  {
+   "kind": "vo",
+   "vo": "hook",
+   "src": 1922.3,
+   "norm": false,
+   "gain_db": 6
+  },
+  {
+   "kind": "az",
+   "in": 3.1,
+   "out": 5.1
+  },
+  {
+   "kind": "az",
+   "in": 13.1,
+   "out": 16.7
+  },
+  {
+   "kind": "az",
+   "in": 328.4,
+   "out": 335.0
+  },
+  {
+   "kind": "az",
+   "in": 372.7,
+   "out": 381.9
+  },
+  {
+   "kind": "az",
+   "in": 856.6,
+   "out": 859.5
+  },
+  {
+   "kind": "az",
+   "in": 926.2,
+   "out": 928.3
+  },
+  {
+   "kind": "az",
+   "in": 1922.3,
+   "out": 1923.9,
+   "zoom": 1.18
+  },
+  {
+   "kind": "az",
+   "in": 1925.8,
+   "out": 1931.2
+  },
+  {
+   "kind": "outro",
+   "vo": "vo_outro",
+   "dur": 4.0,
+   "src": 1922.3,
+   "lines": [
+    "FULL VIDEO ON",
+    "@MakshaMC",
+    "I Built the Best Base",
+    "on My School SMP",
+    "CC BY, link in description"
+   ]
+  }
+ ],
+ "music": {
+  "file": "music.mp3",
+  "vol": 0.1
+ },
+ "whoosh": {
+  "file": "whoosh.mp3",
+  "vol": 0.35
+ }
+}

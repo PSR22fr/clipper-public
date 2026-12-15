@@ -1,0 +1,70 @@
+{
+ "title": "SIX HUNTERS|MINECRAFT?",
+ "source": "src/full.mp4",
+ "segments": [
+  {
+   "kind": "vo",
+   "vo": "hook",
+   "src": 138.5,
+   "norm": false,
+   "gain_db": 6
+  },
+  {
+   "kind": "az",
+   "in": 3.4,
+   "out": 7.2
+  },
+  {
+   "kind": "az",
+   "in": 29.2,
+   "out": 36.7
+  },
+  {
+   "kind": "az",
+   "in": 47.0,
+   "out": 53.6
+  },
+  {
+   "kind": "az",
+   "in": 56.7,
+   "out": 63.3
+  },
+  {
+   "kind": "az",
+   "in": 138.3,
+   "out": 146.4
+  },
+  {
+   "kind": "az",
+   "in": 172.9,
+   "out": 180.0,
+   "zoom": 1.18
+  },
+  {
+   "kind": "az",
+   "in": 242.8,
+   "out": 251.6
+  },
+  {
+   "kind": "outro",
+   "vo": "vo_outro",
+   "dur": 4.0,
+   "src": 138.5,
+   "lines": [
+    "FULL VIDEO ON",
+    "@PIoomsy",
+    "Dream vs 6 Hunters",
+    "Could’ve Been Better",
+    "CC BY, link in description"
+   ]
+  }
+ ],
+ "music": {
+  "file": "music.mp3",
+  "vol": 0.1
+ },
+ "whoosh": {
+  "file": "whoosh.mp3",
+  "vol": 0.35
+ }
+}

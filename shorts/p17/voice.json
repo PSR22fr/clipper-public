@@ -1,0 +1,10 @@
+{
+ "voice": "am_puck",
+ "hook": {
+  "q": "Did this Minecraft player really turn the whole world into circles...?",
+  "shout": "EVEN THE CHICKENS?!"
+ },
+ "lines": {
+  "vo_outro": "Watch the full video on Bandi's channel."
+ }
+}

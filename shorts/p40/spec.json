@@ -1,0 +1,75 @@
+{
+ "title": "AUTOMATIC|FARM CITY",
+ "source": "src/full.mp4",
+ "segments": [
+  {
+   "kind": "vo",
+   "vo": "hook",
+   "src": 2079.5,
+   "norm": false,
+   "gain_db": 6
+  },
+  {
+   "kind": "az",
+   "in": 3,
+   "out": 7.1
+  },
+  {
+   "kind": "az",
+   "in": 25.1,
+   "out": 28.2
+  },
+  {
+   "kind": "az",
+   "in": 59.1,
+   "out": 66.2
+  },
+  {
+   "kind": "az",
+   "in": 151.7,
+   "out": 155.2
+  },
+  {
+   "kind": "az",
+   "in": 456.6,
+   "out": 464.4
+  },
+  {
+   "kind": "az",
+   "in": 476.4,
+   "out": 481.2
+  },
+  {
+   "kind": "az",
+   "in": 612.8,
+   "out": 619.7
+  },
+  {
+   "kind": "az",
+   "in": 2079.5,
+   "out": 2086.7,
+   "zoom": 1.18
+  },
+  {
+   "kind": "outro",
+   "vo": "vo_outro",
+   "dur": 4.0,
+   "src": 2079.5,
+   "lines": [
+    "FULL VIDEO ON",
+    "@agnisbad",
+    "I Built the BEST",
+    "Automatic Farms in Mi…",
+    "CC BY, link in description"
+   ]
+  }
+ ],
+ "music": {
+  "file": "music.mp3",
+  "vol": 0.1
+ },
+ "whoosh": {
+  "file": "whoosh.mp3",
+  "vol": 0.35
+ }
+}

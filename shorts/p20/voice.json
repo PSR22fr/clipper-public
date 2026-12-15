@@ -1,0 +1,10 @@
+{
+ "voice": "am_puck",
+ "hook": {
+  "q": "Did this Minecraft player really set the whole Pale Garden on fire...?",
+  "shout": "ALL OF IT?!"
+ },
+ "lines": {
+  "vo_outro": "Watch the full video on RileyTastic's channel."
+ }
+}

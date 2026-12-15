@@ -1,0 +1,10 @@
+{
+ "voice": "am_puck",
+ "hook": {
+  "q": "Did this hardcore Minecraft player actually survive one hundred days without dying...?",
+  "shout": "HE NEEDED A TOTEM?!"
+ },
+ "lines": {
+  "vo_outro": "Watch the full video on MotionU MC's channel."
+ }
+}

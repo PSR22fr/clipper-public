@@ -1,0 +1,10 @@
+{
+ "voice": "am_puck",
+ "hook": {
+  "q": "Did this Minecraft player really survive an EF5 tornado...?",
+  "shout": "THE HOUSE IS GONE?!"
+ },
+ "lines": {
+  "vo_outro": "Watch the full video on Luka Andrews's channel."
+ }
+}

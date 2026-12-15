@@ -1,0 +1,60 @@
+{
+ "title": "END PORTAL|UNDER BASE",
+ "source": "src/full.mp4",
+ "segments": [
+  {
+   "kind": "vo",
+   "vo": "hook",
+   "src": 20.9,
+   "norm": false,
+   "gain_db": 6
+  },
+  {
+   "kind": "az",
+   "in": 3.9,
+   "out": 11.6
+  },
+  {
+   "kind": "az",
+   "in": 11.6,
+   "out": 19.6,
+   "zoom": 1.18
+  },
+  {
+   "kind": "az",
+   "in": 19.6,
+   "out": 25.3
+  },
+  {
+   "kind": "az",
+   "in": 33.2,
+   "out": 45.6
+  },
+  {
+   "kind": "az",
+   "in": 223.2,
+   "out": 233.4
+  },
+  {
+   "kind": "outro",
+   "vo": "vo_outro",
+   "dur": 4.0,
+   "src": 20.9,
+   "lines": [
+    "FULL VIDEO ON",
+    "@CallMeKevin",
+    "My Minecraft Hardcore",
+    "world is absolutely b…",
+    "CC BY, link in description"
+   ]
+  }
+ ],
+ "music": {
+  "file": "music.mp3",
+  "vol": 0.1
+ },
+ "whoosh": {
+  "file": "whoosh.mp3",
+  "vol": 0.35
+ }
+}

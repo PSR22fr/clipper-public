@@ -1,0 +1,10 @@
+{
+ "voice": "am_puck",
+ "hook": {
+  "q": "Did Minecraft really store your security keys in plain text...?",
+  "shout": "PLAIN TEXT?!"
+ },
+ "lines": {
+  "vo_outro": "Watch the full video on Aizistral's channel."
+ }
+}

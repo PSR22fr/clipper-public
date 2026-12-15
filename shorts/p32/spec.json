@@ -1,0 +1,70 @@
+{
+ "title": "2011 MINECRAFT|STRUCTURES?",
+ "source": "src/full.mp4",
+ "segments": [
+  {
+   "kind": "vo",
+   "vo": "hook",
+   "src": 3.3,
+   "norm": false,
+   "gain_db": 6
+  },
+  {
+   "kind": "az",
+   "in": 3.3,
+   "out": 5.2
+  },
+  {
+   "kind": "az",
+   "in": 5.2,
+   "out": 10.2
+  },
+  {
+   "kind": "az",
+   "in": 12.1,
+   "out": 18.3
+  },
+  {
+   "kind": "az",
+   "in": 90.1,
+   "out": 98.2
+  },
+  {
+   "kind": "az",
+   "in": 315.4,
+   "out": 318.8,
+   "zoom": 1.18
+  },
+  {
+   "kind": "az",
+   "in": 319.5,
+   "out": 321.4
+  },
+  {
+   "kind": "az",
+   "in": 321.4,
+   "out": 322.0
+  },
+  {
+   "kind": "outro",
+   "vo": "vo_outro",
+   "dur": 4.0,
+   "src": 3.3,
+   "lines": [
+    "FULL VIDEO ON",
+    "@BoxBlair",
+    "What If Every",
+    "Structure in Minecraf…",
+    "CC BY, link in description"
+   ]
+  }
+ ],
+ "music": {
+  "file": "music.mp3",
+  "vol": 0.1
+ },
+ "whoosh": {
+  "file": "whoosh.mp3",
+  "vol": 0.35
+ }
+}
