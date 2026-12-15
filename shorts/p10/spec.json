@@ -1,0 +1,75 @@
+{
+ "title": "DESTROYING P2W|SERVER ECONOMY",
+ "source": "src/full.mp4",
+ "segments": [
+  {
+   "kind": "vo",
+   "vo": "hook",
+   "src": 285.7,
+   "norm": false,
+   "gain_db": 6
+  },
+  {
+   "kind": "az",
+   "in": 3.2,
+   "out": 6.0
+  },
+  {
+   "kind": "az",
+   "in": 96.8,
+   "out": 102.6
+  },
+  {
+   "kind": "az",
+   "in": 106.5,
+   "out": 111.1
+  },
+  {
+   "kind": "az",
+   "in": 114.6,
+   "out": 118.6
+  },
+  {
+   "kind": "az",
+   "in": 285.7,
+   "out": 288.0,
+   "zoom": 1.18
+  },
+  {
+   "kind": "az",
+   "in": 596.5,
+   "out": 599.7
+  },
+  {
+   "kind": "az",
+   "in": 657.1,
+   "out": 661.0
+  },
+  {
+   "kind": "az",
+   "in": 957.7,
+   "out": 960.5
+  },
+  {
+   "kind": "outro",
+   "vo": "vo_outro",
+   "dur": 4.0,
+   "src": 285.7,
+   "lines": [
+    "FULL VIDEO ON",
+    "@eTurboMC",
+    "Duping on a Pay-To-Win",
+    "Minecraft Server (OWN…",
+    "CC BY, link in description"
+   ]
+  }
+ ],
+ "music": {
+  "file": "music.mp3",
+  "vol": 0.1
+ },
+ "whoosh": {
+  "file": "whoosh.mp3",
+  "vol": 0.35
+ }
+}

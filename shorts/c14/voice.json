@@ -1,0 +1,10 @@
+{
+ "voice": "am_puck",
+ "hook": {
+  "q": "Did this Minecraft player really build an entire city out of pure gold blocks...?",
+  "shout": "TRAPPED FOREVER!"
+ },
+ "lines": {
+  "vo_outro": "Watch the full video on DashPum4's channel."
+ }
+}

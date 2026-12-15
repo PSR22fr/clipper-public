@@ -1,0 +1,75 @@
+{
+ "title": "MILLION DOLLAR|TORNADO BASE",
+ "source": "src/full.mp4",
+ "segments": [
+  {
+   "kind": "vo",
+   "vo": "hook",
+   "src": 252.4,
+   "norm": false,
+   "gain_db": 6
+  },
+  {
+   "kind": "az",
+   "in": 3.3,
+   "out": 12.3
+  },
+  {
+   "kind": "az",
+   "in": 34.5,
+   "out": 37.7
+  },
+  {
+   "kind": "az",
+   "in": 63.9,
+   "out": 71.5
+  },
+  {
+   "kind": "az",
+   "in": 113.6,
+   "out": 121.1
+  },
+  {
+   "kind": "az",
+   "in": 133.1,
+   "out": 136.9
+  },
+  {
+   "kind": "az",
+   "in": 229.1,
+   "out": 232.8
+  },
+  {
+   "kind": "az",
+   "in": 240.8,
+   "out": 247.0
+  },
+  {
+   "kind": "az",
+   "in": 252.4,
+   "out": 258.3,
+   "zoom": 1.18
+  },
+  {
+   "kind": "outro",
+   "vo": "vo_outro",
+   "dur": 4.0,
+   "src": 252.4,
+   "lines": [
+    "FULL VIDEO ON",
+    "@Luka_Andrews",
+    "$1 vs $1,000,000",
+    "Tornado Shelter in Mi…",
+    "CC BY, link in description"
+   ]
+  }
+ ],
+ "music": {
+  "file": "music.mp3",
+  "vol": 0.1
+ },
+ "whoosh": {
+  "file": "whoosh.mp3",
+  "vol": 0.35
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "voice": "am_puck",
+ "hook": {
+  "q": "Did this Minecraft player really survive 100 days on a treeless island...?",
+  "shout": "TREES AT LAST!"
+ },
+ "lines": {
+  "vo_outro": "Watch the full video on Kwizzle's channel."
+ }
+}

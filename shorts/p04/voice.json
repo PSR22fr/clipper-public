@@ -1,0 +1,10 @@
+{
+ "voice": "am_puck",
+ "hook": {
+  "q": "Did this Minecraft player really beat the Ender Dragon without ever leaving the ocean...?",
+  "shout": "WITH ONE HIT?!"
+ },
+ "lines": {
+  "vo_outro": "Watch the full video on Edophobia's channel."
+ }
+}

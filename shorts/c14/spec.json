@@ -1,0 +1,70 @@
+{
+ "title": "GOLD BLOCK CITY|FOR PIGLINS?",
+ "source": "src/full.mp4",
+ "segments": [
+  {
+   "kind": "vo",
+   "vo": "hook",
+   "src": 159.3,
+   "norm": false,
+   "gain_db": 6
+  },
+  {
+   "kind": "az",
+   "in": 3.0,
+   "out": 7.0
+  },
+  {
+   "kind": "az",
+   "in": 8.3,
+   "out": 13.7
+  },
+  {
+   "kind": "az",
+   "in": 110.6,
+   "out": 114.0
+  },
+  {
+   "kind": "az",
+   "in": 116.3,
+   "out": 121.2
+  },
+  {
+   "kind": "az",
+   "in": 121.7,
+   "out": 128.9
+  },
+  {
+   "kind": "az",
+   "in": 140.9,
+   "out": 144.3
+  },
+  {
+   "kind": "az",
+   "in": 155.0,
+   "out": 162.4,
+   "zoom": 1.18
+  },
+  {
+   "kind": "outro",
+   "vo": "vo_outro",
+   "dur": 4.0,
+   "src": 159.3,
+   "lines": [
+    "FULL VIDEO ON",
+    "@DashPum4",
+    "The New King of Gold",
+    "Farms (Survival Minec…",
+    "CC BY, link in description"
+   ]
+  }
+ ],
+ "music": {
+  "file": "music.mp3",
+  "vol": 0.1
+ },
+ "whoosh": {
+  "file": "whoosh.mp3",
+  "vol": 0.35
+ }
+}

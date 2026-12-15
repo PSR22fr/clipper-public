@@ -1,0 +1,10 @@
+{
+ "voice": "am_puck",
+ "hook": {
+  "q": "Did this Minecraft player really spot a secret trap using sunflowers...?",
+  "shout": "WITH SUNFLOWERS?!"
+ },
+ "lines": {
+  "vo_outro": "Watch the full video on ShadowMage's channel."
+ }
+}

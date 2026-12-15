@@ -1,0 +1,60 @@
+{
+ "title": "SECRETS FOUND|IN MINECRAFT?",
+ "source": "src/full.mp4",
+ "segments": [
+  {
+   "kind": "vo",
+   "vo": "hook",
+   "src": 9.0,
+   "norm": false,
+   "gain_db": 6
+  },
+  {
+   "kind": "az",
+   "in": 3.3,
+   "out": 6.6
+  },
+  {
+   "kind": "az",
+   "in": 6.8,
+   "out": 15.2
+  },
+  {
+   "kind": "az",
+   "in": 15.2,
+   "out": 20.0,
+   "zoom": 1.18
+  },
+  {
+   "kind": "az",
+   "in": 67.8,
+   "out": 72.7
+  },
+  {
+   "kind": "az",
+   "in": 72.8,
+   "out": 77.8
+  },
+  {
+   "kind": "outro",
+   "vo": "vo_outro",
+   "dur": 4.0,
+   "src": 9.0,
+   "lines": [
+    "FULL VIDEO ON",
+    "@ShadowMageYT",
+    "If Grox Joined the",
+    "Lifesteal SMP",
+    "CC BY, link in description"
+   ]
+  }
+ ],
+ "music": {
+  "file": "music.mp3",
+  "vol": 0.1
+ },
+ "whoosh": {
+  "file": "whoosh.mp3",
+  "vol": 0.35
+ }
+}

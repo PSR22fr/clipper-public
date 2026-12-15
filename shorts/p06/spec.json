@@ -1,0 +1,70 @@
+{
+ "title": "100 DAYS IN|INFDEV?",
+ "source": "src/full.mp4",
+ "segments": [
+  {
+   "kind": "vo",
+   "vo": "hook",
+   "src": 615.8,
+   "norm": false,
+   "gain_db": 6
+  },
+  {
+   "kind": "az",
+   "in": 3.5,
+   "out": 9.0
+  },
+  {
+   "kind": "az",
+   "in": 340.4,
+   "out": 347.5
+  },
+  {
+   "kind": "az",
+   "in": 615.8,
+   "out": 622.1
+  },
+  {
+   "kind": "az",
+   "in": 1076.4,
+   "out": 1079.8
+  },
+  {
+   "kind": "az",
+   "in": 1205.6,
+   "out": 1211.7
+  },
+  {
+   "kind": "az",
+   "in": 1218.0,
+   "out": 1220.5
+  },
+  {
+   "kind": "az",
+   "in": 1747.2,
+   "out": 1753.2,
+   "zoom": 1.18
+  },
+  {
+   "kind": "outro",
+   "vo": "vo_outro",
+   "dur": 4.0,
+   "src": 615.8,
+   "lines": [
+    "FULL VIDEO ON",
+    "@RileyTastic",
+    "I Survived 100 DAYS In",
+    "Minecraft’s FORGOTTEN…",
+    "CC BY, link in description"
+   ]
+  }
+ ],
+ "music": {
+  "file": "music.mp3",
+  "vol": 0.1
+ },
+ "whoosh": {
+  "file": "whoosh.mp3",
+  "vol": 0.35
+ }
+}

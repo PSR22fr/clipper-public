@@ -1,0 +1,75 @@
+{
+ "title": "BEATING MC|MOB DROPS ONLY",
+ "source": "src/full.mp4",
+ "segments": [
+  {
+   "kind": "vo",
+   "vo": "hook",
+   "src": 1384.9,
+   "norm": false,
+   "gain_db": 6
+  },
+  {
+   "kind": "az",
+   "in": 0.1,
+   "out": 1.1
+  },
+  {
+   "kind": "az",
+   "in": 4.6,
+   "out": 6.9
+  },
+  {
+   "kind": "az",
+   "in": 8.3,
+   "out": 11.3
+  },
+  {
+   "kind": "az",
+   "in": 40.9,
+   "out": 42.6
+  },
+  {
+   "kind": "az",
+   "in": 42.9,
+   "out": 46.2
+  },
+  {
+   "kind": "az",
+   "in": 381.8,
+   "out": 384.2
+  },
+  {
+   "kind": "az",
+   "in": 398.8,
+   "out": 402.3
+  },
+  {
+   "kind": "az",
+   "in": 1377.8,
+   "out": 1388.3,
+   "zoom": 1.18
+  },
+  {
+   "kind": "outro",
+   "vo": "vo_outro",
+   "dur": 4.0,
+   "src": 1384.9,
+   "lines": [
+    "FULL VIDEO ON",
+    "@MetiMC",
+    "Can I Beat Minecraft",
+    "Only Using Mob Drops?",
+    "CC BY, link in description"
+   ]
+  }
+ ],
+ "music": {
+  "file": "music.mp3",
+  "vol": 0.1
+ },
+ "whoosh": {
+  "file": "whoosh.mp3",
+  "vol": 0.35
+ }
+}

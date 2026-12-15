@@ -1,0 +1,60 @@
+{
+ "title": "TROLL MODS|IN MINECRAFT",
+ "source": "src/full.mp4",
+ "segments": [
+  {
+   "kind": "vo",
+   "vo": "hook",
+   "src": 61.4,
+   "norm": false,
+   "gain_db": 6
+  },
+  {
+   "kind": "az",
+   "in": 0.0,
+   "out": 3.9
+  },
+  {
+   "kind": "az",
+   "in": 6.3,
+   "out": 14.3
+  },
+  {
+   "kind": "az",
+   "in": 48.3,
+   "out": 55.0
+  },
+  {
+   "kind": "az",
+   "in": 61.4,
+   "out": 68.8
+  },
+  {
+   "kind": "az",
+   "in": 242.4,
+   "out": 250.6,
+   "zoom": 1.18
+  },
+  {
+   "kind": "outro",
+   "vo": "vo_outro",
+   "dur": 4.0,
+   "src": 61.4,
+   "lines": [
+    "FULL VIDEO ON",
+    "@_Bandi",
+    "Downloading every",
+    "troll mod in minecraf…",
+    "CC BY, link in description"
+   ]
+  }
+ ],
+ "music": {
+  "file": "music.mp3",
+  "vol": 0.1
+ },
+ "whoosh": {
+  "file": "whoosh.mp3",
+  "vol": 0.35
+ }
+}

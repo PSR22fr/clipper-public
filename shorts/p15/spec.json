@@ -1,0 +1,75 @@
+{
+ "title": "TORNADO TEST|DIRT WINS?",
+ "source": "src/full.mp4",
+ "segments": [
+  {
+   "kind": "vo",
+   "vo": "hook",
+   "src": 182.1,
+   "norm": false,
+   "gain_db": 6
+  },
+  {
+   "kind": "az",
+   "in": 3.5,
+   "out": 8.4
+  },
+  {
+   "kind": "az",
+   "in": 9.2,
+   "out": 14.0
+  },
+  {
+   "kind": "az",
+   "in": 21.4,
+   "out": 23.2
+  },
+  {
+   "kind": "az",
+   "in": 160.5,
+   "out": 165.9
+  },
+  {
+   "kind": "az",
+   "in": 179.5,
+   "out": 183.9,
+   "zoom": 1.18
+  },
+  {
+   "kind": "az",
+   "in": 187.3,
+   "out": 190.6
+  },
+  {
+   "kind": "az",
+   "in": 203.5,
+   "out": 204.7
+  },
+  {
+   "kind": "az",
+   "in": 220.4,
+   "out": 222.7
+  },
+  {
+   "kind": "outro",
+   "vo": "vo_outro",
+   "dur": 4.0,
+   "src": 182.1,
+   "lines": [
+    "FULL VIDEO ON",
+    "@ImSirSam",
+    "2 Idiots Ruin",
+    "Minecraft’s Tornado M…",
+    "CC BY, link in description"
+   ]
+  }
+ ],
+ "music": {
+  "file": "music.mp3",
+  "vol": 0.1
+ },
+ "whoosh": {
+  "file": "whoosh.mp3",
+  "vol": 0.35
+ }
+}

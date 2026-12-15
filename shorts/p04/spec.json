@@ -1,0 +1,75 @@
+{
+ "title": "BEAT THE DRAGON|ON A NAUTILUS?",
+ "source": "src/full.mp4",
+ "segments": [
+  {
+   "kind": "vo",
+   "vo": "hook",
+   "src": 2763.7,
+   "norm": false,
+   "gain_db": 6
+  },
+  {
+   "kind": "az",
+   "in": 3.2,
+   "out": 9.7
+  },
+  {
+   "kind": "az",
+   "in": 107.5,
+   "out": 111.6
+  },
+  {
+   "kind": "az",
+   "in": 152.5,
+   "out": 155.7
+  },
+  {
+   "kind": "az",
+   "in": 647.4,
+   "out": 650.8
+  },
+  {
+   "kind": "az",
+   "in": 1237.0,
+   "out": 1241.0
+  },
+  {
+   "kind": "az",
+   "in": 2657.5,
+   "out": 2662.0
+  },
+  {
+   "kind": "az",
+   "in": 2758.1,
+   "out": 2769.1,
+   "zoom": 1.18
+  },
+  {
+   "kind": "az",
+   "in": 2780.8,
+   "out": 2788.8
+  },
+  {
+   "kind": "outro",
+   "vo": "vo_outro",
+   "dur": 4.0,
+   "src": 2763.7,
+   "lines": [
+    "FULL VIDEO ON",
+    "@Edophobia",
+    "I Survived 100 Days",
+    "Trapped on a Nautilus",
+    "CC BY, link in description"
+   ]
+  }
+ ],
+ "music": {
+  "file": "music.mp3",
+  "vol": 0.1
+ },
+ "whoosh": {
+  "file": "whoosh.mp3",
+  "vol": 0.35
+ }
+}

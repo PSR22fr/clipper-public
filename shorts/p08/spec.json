@@ -1,0 +1,65 @@
+{
+ "title": "REALISTIC TORNADO|DESTROYED TOWN?",
+ "source": "src/full.mp4",
+ "segments": [
+  {
+   "kind": "vo",
+   "vo": "hook",
+   "src": 57.7,
+   "norm": false,
+   "gain_db": 6
+  },
+  {
+   "kind": "az",
+   "in": 3.6,
+   "out": 8.8
+  },
+  {
+   "kind": "az",
+   "in": 57.7,
+   "out": 61.9
+  },
+  {
+   "kind": "az",
+   "in": 71.7,
+   "out": 76.0
+  },
+  {
+   "kind": "az",
+   "in": 94.4,
+   "out": 100.8
+  },
+  {
+   "kind": "az",
+   "in": 162.9,
+   "out": 168.1
+  },
+  {
+   "kind": "az",
+   "in": 360.1,
+   "out": 366.4,
+   "zoom": 1.18
+  },
+  {
+   "kind": "outro",
+   "vo": "vo_outro",
+   "dur": 4.0,
+   "src": 57.7,
+   "lines": [
+    "FULL VIDEO ON",
+    "@Luka_Andrews",
+    "I Survived a Realistic",
+    "Tornado in Minecraft",
+    "CC BY, link in description"
+   ]
+  }
+ ],
+ "music": {
+  "file": "music.mp3",
+  "vol": 0.1
+ },
+ "whoosh": {
+  "file": "whoosh.mp3",
+  "vol": 0.35
+ }
+}

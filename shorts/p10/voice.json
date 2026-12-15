@@ -1,0 +1,10 @@
+{
+ "voice": "am_puck",
+ "hook": {
+  "q": "Did this Minecraft player really crash a pay-to-win server's economy...?",
+  "shout": "IT WORKED, IT WORKED!"
+ },
+ "lines": {
+  "vo_outro": "Watch the full video on eTurbo's channel."
+ }
+}
