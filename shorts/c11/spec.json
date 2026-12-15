@@ -1,0 +1,75 @@
+{
+ "title": "WORLD WAR|IN MINECRAFT?",
+ "source": "src/full.mp4",
+ "segments": [
+  {
+   "kind": "vo",
+   "vo": "hook",
+   "src": 236.0,
+   "norm": false,
+   "gain_db": 6
+  },
+  {
+   "kind": "az",
+   "in": 3.4,
+   "out": 7.2
+  },
+  {
+   "kind": "az",
+   "in": 15.1,
+   "out": 21.8
+  },
+  {
+   "kind": "az",
+   "in": 70.8,
+   "out": 77.7
+  },
+  {
+   "kind": "az",
+   "in": 216.8,
+   "out": 220.8
+  },
+  {
+   "kind": "az",
+   "in": 225.7,
+   "out": 228.5
+  },
+  {
+   "kind": "az",
+   "in": 234.6,
+   "out": 238.4,
+   "zoom": 1.18
+  },
+  {
+   "kind": "az",
+   "in": 238.4,
+   "out": 243.3
+  },
+  {
+   "kind": "az",
+   "in": 551.7,
+   "out": 557.5
+  },
+  {
+   "kind": "outro",
+   "vo": "vo_outro",
+   "dur": 4.0,
+   "src": 236.0,
+   "lines": [
+    "FULL VIDEO ON",
+    "@TripolarGP",
+    "Minecraft Wii U -",
+    "Super Mario Series - …",
+    "CC BY, link in description"
+   ]
+  }
+ ],
+ "music": {
+  "file": "music.mp3",
+  "vol": 0.1
+ },
+ "whoosh": {
+  "file": "whoosh.mp3",
+  "vol": 0.35
+ }
+}

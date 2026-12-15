@@ -1,0 +1,10 @@
+{
+ "voice": "am_puck",
+ "hook": {
+  "q": "Can this Minecraft player destroy the entire Mushroom Kingdom in one shot...?",
+  "shout": "IN ONE SHOT?!"
+ },
+ "lines": {
+  "vo_outro": "Watch the full video on Tripolar's channel."
+ }
+}
