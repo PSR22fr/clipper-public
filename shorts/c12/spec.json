@@ -1,0 +1,75 @@
+{
+ "title": "YOUR MOM|JOKES WORK?",
+ "source": "src/full.mp4",
+ "segments": [
+  {
+   "kind": "vo",
+   "vo": "hook",
+   "src": 49.8,
+   "norm": false,
+   "gain_db": 6
+  },
+  {
+   "kind": "az",
+   "in": 3.2,
+   "out": 6.8
+  },
+  {
+   "kind": "az",
+   "in": 6.8,
+   "out": 13.0
+  },
+  {
+   "kind": "az",
+   "in": 16.7,
+   "out": 21.7
+  },
+  {
+   "kind": "az",
+   "in": 34.8,
+   "out": 39.0
+  },
+  {
+   "kind": "az",
+   "in": 39.6,
+   "out": 42.6
+  },
+  {
+   "kind": "az",
+   "in": 43.5,
+   "out": 46.0
+  },
+  {
+   "kind": "az",
+   "in": 46.0,
+   "out": 49.8
+  },
+  {
+   "kind": "az",
+   "in": 49.8,
+   "out": 59.0,
+   "zoom": 1.18
+  },
+  {
+   "kind": "outro",
+   "vo": "vo_outro",
+   "dur": 4.0,
+   "src": 49.8,
+   "lines": [
+    "FULL VIDEO ON",
+    "@InternetCityLIVE",
+    "Grox is a TOP TIER",
+    "MENACE!! - (1,000,000…",
+    "CC BY, link in description"
+   ]
+  }
+ ],
+ "music": {
+  "file": "music.mp3",
+  "vol": 0.1
+ },
+ "whoosh": {
+  "file": "whoosh.mp3",
+  "vol": 0.35
+ }
+}
