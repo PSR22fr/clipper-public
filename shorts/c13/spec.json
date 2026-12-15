@@ -1,0 +1,55 @@
+{
+ "title": "SURVIVING|20 GIANTS",
+ "source": "src/full.mp4",
+ "segments": [
+  {
+   "kind": "vo",
+   "vo": "hook",
+   "src": 17.4,
+   "norm": false,
+   "gain_db": 6
+  },
+  {
+   "kind": "az",
+   "in": 3.2,
+   "out": 7.3
+  },
+  {
+   "kind": "az",
+   "in": 7.3,
+   "out": 16.1
+  },
+  {
+   "kind": "az",
+   "in": 16.3,
+   "out": 25.2
+  },
+  {
+   "kind": "az",
+   "in": 25.4,
+   "out": 28.5,
+   "zoom": 1.18
+  },
+  {
+   "kind": "outro",
+   "vo": "vo_outro",
+   "dur": 4.0,
+   "src": 17.4,
+   "lines": [
+    "FULL VIDEO ON",
+    "@Painful",
+    "I Survived 400 Days in",
+    "Modded Hardcore Minec…",
+    "CC BY, link in description"
+   ]
+  }
+ ],
+ "music": {
+  "file": "music.mp3",
+  "vol": 0.1
+ },
+ "whoosh": {
+  "file": "whoosh.mp3",
+  "vol": 0.35
+ }
+}

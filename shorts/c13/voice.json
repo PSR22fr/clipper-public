@@ -1,0 +1,10 @@
+{
+ "voice": "am_puck",
+ "hook": {
+  "q": "Can a Minecraft player survive 20 angry giants attacking at once...?",
+  "shout": "ALMOST DIED!"
+ },
+ "lines": {
+  "vo_outro": "Watch the full video on Painful's channel."
+ }
+}

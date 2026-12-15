@@ -11,7 +11,7 @@ TPL = ROOT / "shorts/m01/assets"
 def job(name, pct, detail, state="running"): subprocess.run(JOB + [name, "--pct", str(pct), "--detail", detail, "--state", state], capture_output=True)
 def ytj(*a): return subprocess.run(["yt-dlp", "--no-warnings", *a], capture_output=True, text=True, encoding="utf-8")
 def gemini(prompt):
-    for m in ["gemini-3-flash-preview", "gemini-2.5-flash", "gemini-flash-latest"]:
+    for m in ["gemini-3-flash-preview", "gemini-flash-latest", "gemini-flash-lite-latest", "gemini-3.1-flash-lite-preview"]:
         for _ in range(3):
             try:
                 req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent?key={os.environ['GEMINI_API_KEY']}",
@@ -20,7 +20,9 @@ def gemini(prompt):
                 d = json.load(urllib.request.urlopen(req, timeout=240))
                 return json.loads(d["candidates"][0]["content"]["parts"][0]["text"])
             except Exception as e:
-                print("gemini", m, e); time.sleep(8)
+                print("gemini", m, e)
+                if "429" in str(e) or "404" in str(e): time.sleep(2); break  # daily quota used up: next model
+                time.sleep(8)
     raise RuntimeError("Gemini failed")
 def clean(s): return re.sub(r"[:%\\]", "", s.replace("'", "’")).strip()
 def split2(t, n=22):
