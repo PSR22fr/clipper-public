@@ -1,6 +1,6 @@
 """build_short.py SPEC.json - assemble a context Short (blur layout, VO, karaoke captions with a yellow
 highlight box, fixed top title, cliffhanger, creator outro) from a source video. Runs on GitHub Actions."""
-import json, subprocess, sys
+import json, re, subprocess, sys
 from pathlib import Path
 
 spec_p = Path(sys.argv[1]); spec = json.loads(spec_p.read_text(encoding="utf-8"))
@@ -22,6 +22,24 @@ def layout(s):
         x, y, w, h = s["crop"]
         vf = vf.replace("[0:v]split", f"[0:v]crop=iw*{w}:ih*{h}:iw*{x}:ih*{y},split", 1)
     return vf
+def dead(at, d, freeze=False):
+    """Black (and, if asked, frozen) stretches of the source picture between at and at + d, as [(start, end)] from 0."""
+    vf = "blackdetect=d=0.3:pic_th=0.97:pix_th=0.08" + (",freezedetect=n=0.001:d=1" if freeze else "")
+    e = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-ss", str(at), "-t", str(d), "-i", SRC, "-an", "-vf", vf, "-f", "null", "-"],
+                       capture_output=True, text=True, errors="replace").stderr
+    b = [(float(x), float(y)) for x, y in re.findall(r"black_start:([\d.]+) black_end:([\d.]+)", e)]
+    return b + [(float(x), d) for x in re.findall(r"freeze_start: ([\d.]+)", e)]
+def cover(at, d, fc, n):
+    """Some sources go black while the creator talks: show moving footage from another cut there. n = index of the extra input."""
+    bad = dead(at, d)
+    if not bad: return [], fc
+    for c in sorted((x for x in spec["segments"] if x["kind"] == "az"), key=lambda x: x["out"] - x["in"], reverse=True):
+        p = c.get("pic", c["in"])
+        if abs(p - at) > d and not dead(p, d, True): break
+    else: print(f"WARNING black picture at {at}, nothing to cover it"); return [], fc
+    print(f"covering black picture at {at} {bad} with footage from {p}")
+    en = "+".join(f"between(t,{a:.3f},{b:.3f})" for a, b in bad)
+    return ["-ss", p, "-t", d, "-i", SRC], f"[0:v]fps=30[m];[{n}:v]fps=30[c];[m][c]overlay=enable='{en}'[pic];" + fc.replace("[0:v]", "[pic]", 1)
 ENC = ["-c:v", "libx264", "-preset", "medium", "-crf", "18", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2"]
 
 segs, words, t = [], [], 0.0
@@ -30,7 +48,8 @@ for i, s in enumerate(spec["segments"]):
     if s["kind"] == "az":
         d = s["out"] - s["in"]; vf = layout(s)
         # s["pic"]: show the picture from another time while this cut's own audio plays
-        run("ffmpeg", "-v", "error", "-y", "-ss", s.get("pic", s["in"]), "-t", d, "-i", SRC, "-ss", s["in"], "-t", d, "-i", SRC, "-filter_complex", vf + ";[1:a]aresample=48000,loudnorm=I=-15:TP=-1.5:LRA=11,aresample=48000[a]",
+        ex, vf = cover(s.get("pic", s["in"]), d, vf, 2)
+        run("ffmpeg", "-v", "error", "-y", "-ss", s.get("pic", s["in"]), "-t", d, "-i", SRC, "-ss", s["in"], "-t", d, "-i", SRC, *ex, "-filter_complex", vf + ";[1:a]aresample=48000,loudnorm=I=-15:TP=-1.5:LRA=11,aresample=48000[a]",
             "-map", "[v]", "-map", "[a]", *ENC, out)
         ws = [(ms / 1000, w) for ms, w in src_words if s["in"] <= ms / 1000 < s["out"] - 0.05 and not w.startswith("[")]
         for k, (st, w) in enumerate(ws):
@@ -66,6 +85,8 @@ for i, s in enumerate(spec["segments"]):
                   # norm: false keeps a line's own dynamics (the hook's quiet question -> loud shout)
                   (f"volume={s.get('gain_db', 0)}dB,alimiter=limit=0.95" if s.get("norm") is False
                    else "loudnorm=I=-15:TP=-1.5:LRA=11,aresample=48000") + "[a]")
+        if not s.get("black"):
+            ex, fc = cover(s["src"], d, fc, ins.count("-i")); ins = [*ins, *ex]
         run("ffmpeg", "-v", "error", "-y", *ins, "-t", d, "-filter_complex", fc, "-map", "[v]", "-map", "[a]", *ENC, out)
         for w, st, en in vw:
             words.append([w, t + st, t + en])

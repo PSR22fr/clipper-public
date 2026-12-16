@@ -118,8 +118,11 @@ def source(sid, yt):  # YouTube blocks GitHub's runners: download here (network 
     if gh("release", "view", tag, "-R", REPO, "--json", "assets", "--jq", ".assets[].name") == "full.mp4": return tag
     job(f"Short {sid}", 25, "downloading source (network only)")
     d = ROOT / "out" / "_src" / yt; d.mkdir(parents=True, exist_ok=True)
-    subprocess.run(["yt-dlp", "-q", "--no-warnings", "-f", "bv*[height<=720][ext=mp4]+ba[ext=m4a]/b[height<=720]", "--merge-output-format", "mp4",
-                    "-o", str(d / "full.mp4"), f"https://www.youtube.com/watch?v={yt}"], check=True)
+    for n in range(4):  # YouTube sometimes answers 403 halfway: wait and continue from the partial file
+        if subprocess.run(["yt-dlp", "-q", "--no-warnings", "-f", "bv*[height<=720][ext=mp4]+ba[ext=m4a]/b[height<=720]", "--merge-output-format", "mp4",
+                           "-o", str(d / "full.mp4"), f"https://www.youtube.com/watch?v={yt}"]).returncode == 0: break
+        time.sleep(30 * (n + 1))
+    else: raise RuntimeError("YouTube download failed 4 times")
     job(f"Short {sid}", 32, "uploading source to GitHub")
     subprocess.run(["gh", "release", "create", tag, str(d / "full.mp4"), "-R", REPO, "-t", f"Source: {yt} (CC BY)", "-n", f"https://www.youtube.com/watch?v={yt}"], check=True)
     shutil.rmtree(d, ignore_errors=True); return tag
